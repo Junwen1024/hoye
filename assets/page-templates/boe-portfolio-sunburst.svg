@@ -1,0 +1,52 @@
+<g id="generated-content" data-template="body">
+  <!-- Adapted from PPT Master templates/charts/sunburst_chart.svg (MIT). See PPT-MASTER-LICENSE.txt. -->
+  <g id="header-title">
+    <text x="110" y="64" font-size="34" fill="#111214" font-weight="700" text-anchor="start">组合构成旭日图</text>
+  </g>
+  <g id="body-content">
+    <defs>
+      <linearGradient id="main-tone" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#081B36" />
+        <stop offset="1" stop-color="#143962" />
+      </linearGradient>
+    </defs>
+    <rect x="108" y="146" width="1384" height="654" fill="url(#main-tone)" rx="22" />
+    <text x="150" y="211" font-size="38" fill="#FFFFFF" font-weight="700" text-anchor="start">业务组合：从板块看到细分来源</text>
+    <text x="151" y="251" font-size="21" fill="#A7C8E6" font-weight="400" text-anchor="start">示例占比按两层归集，内环为业务板块，外环为板块下的细分</text>
+    <path d="M 546.702 379.010 A 150 150 0 0 1 592.968 671.123 L 574.420 616.169 A 92 92 0 0 0 546.044 437.006 Z" fill="#377EEF" />
+    <path d="M 547.473 311.014 A 218 218 0 0 1 759.588 567.417 L 699.543 556.667 A 157 157 0 0 0 546.781 372.010 Z" fill="#6DA8FF" />
+    <path d="M 758.661 572.276 A 218 218 0 0 1 614.713 735.553 L 595.206 677.756 A 157 157 0 0 0 698.875 560.166 Z" fill="#4D90FA" />
+    <circle cx="897" cy="314" r="9" fill="#377EEF" />
+    <text x="920" y="323" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="start">显示业务</text>
+    <text x="1397" y="323" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="end">45%</text>
+    <circle cx="921" cy="366" r="6" fill="#6DA8FF" />
+    <text x="936" y="373" font-size="20" fill="#A7C8E6" font-weight="400" text-anchor="start">大尺寸 28%</text>
+    <circle cx="1142" cy="366" r="6" fill="#4D90FA" />
+    <text x="1157" y="373" font-size="20" fill="#A7C8E6" font-weight="400" text-anchor="start">中小尺寸 17%</text>
+    <line x1="897" y1="398" x2="1397" y2="398" stroke="#345879" stroke-width="1" />
+    <path d="M 589.731 672.175 A 150 150 0 0 1 395.979 511.889 L 453.601 518.506 A 92 92 0 0 0 572.435 616.814 Z" fill="#168F9E" />
+    <path d="M 610.009 737.081 A 218 218 0 0 1 370.099 659.130 L 419.039 622.717 A 157 157 0 0 0 591.819 678.857 Z" fill="#49DBD3" />
+    <path d="M 367.192 655.128 A 218 218 0 0 1 328.423 504.133 L 389.025 511.091 A 157 157 0 0 0 416.946 619.835 Z" fill="#2CB9BB" />
+    <circle cx="897" cy="454" r="9" fill="#168F9E" />
+    <text x="920" y="463" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="start">物联方案</text>
+    <text x="1397" y="463" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="end">32%</text>
+    <circle cx="921" cy="506" r="6" fill="#49DBD3" />
+    <text x="936" y="513" font-size="20" fill="#A7C8E6" font-weight="400" text-anchor="start">行业应用 20%</text>
+    <circle cx="1142" cy="506" r="6" fill="#2CB9BB" />
+    <text x="1157" y="513" font-size="20" fill="#A7C8E6" font-weight="400" text-anchor="start">平台服务 12%</text>
+    <line x1="897" y1="538" x2="1397" y2="538" stroke="#345879" stroke-width="1" />
+    <path d="M 396.406 508.513 A 150 150 0 0 1 543.298 379.010 L 543.956 437.006 A 92 92 0 0 0 453.862 516.435 Z" fill="#776EE4" />
+    <path d="M 329.043 499.226 A 218 218 0 0 1 426.109 346.273 L 459.377 397.403 A 157 157 0 0 0 389.471 507.557 Z" fill="#B4A5FF" />
+    <path d="M 430.285 343.623 A 218 218 0 0 1 542.527 311.014 L 543.219 372.010 A 157 157 0 0 0 462.384 395.495 Z" fill="#9684F0" />
+    <circle cx="897" cy="594" r="9" fill="#776EE4" />
+    <text x="920" y="603" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="start">创新业务</text>
+    <text x="1397" y="603" font-size="29" fill="#FFFFFF" font-weight="700" text-anchor="end">23%</text>
+    <circle cx="921" cy="646" r="6" fill="#B4A5FF" />
+    <text x="936" y="653" font-size="20" fill="#A7C8E6" font-weight="400" text-anchor="start">创新器件 14%</text>
+    <circle cx="1142" cy="646" r="6" fill="#9684F0" />
+    <text x="1157" y="653" font-size="20" fill="#A7C8E6" font-weight="400" text-anchor="start">新兴应用 9%</text>
+    <line x1="897" y1="678" x2="1397" y2="678" stroke="#345879" stroke-width="1" />
+    <text x="545" y="525" font-size="44" fill="#FFFFFF" font-weight="700" text-anchor="middle">100%</text>
+    <text x="545" y="563" font-size="20" fill="#A7C8E6" font-weight="400" text-anchor="middle">组合占比</text>
+  </g>
+</g>

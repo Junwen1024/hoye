@@ -1,0 +1,303 @@
+<g xmlns="http://www.w3.org/2000/svg" id="generated-content" data-template="body">
+  <defs>
+    <linearGradient id="arrow-main" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00A8ED" stop-opacity="1" />
+      <stop offset="0.21" stop-color="#066CDB" stop-opacity="1" />
+      <stop offset="0.73" stop-color="#0955C7" stop-opacity="1" />
+      <stop offset="1" stop-color="#086ADB" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="arrow-edge" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#4AC2F4" stop-opacity="0.68" />
+      <stop offset="0.25" stop-color="#1DA1F1" stop-opacity="0.12" />
+      <stop offset="0.6" stop-color="#0057C1" stop-opacity="0" />
+      <stop offset="1" stop-color="#0E9EF1" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="arrow-base" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#47BDFA" stop-opacity="0.6" />
+      <stop offset="0.48" stop-color="#003AA9" stop-opacity="0.61" />
+      <stop offset="1" stop-color="#52C1F4" stop-opacity="0.56" />
+    </linearGradient>
+    <linearGradient id="arrow-reflection" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1597EC" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#80D7FF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4F93F0" stop-opacity="0.47" />
+      <stop offset="0.6" stop-color="#80B1F9" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#C9E0FF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#AFDFFF" stop-opacity="0.42" />
+      <stop offset="0.59" stop-color="#009EF0" stop-opacity="0.86" />
+      <stop offset="1" stop-color="#0056D7" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="rim-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCEEFE" stop-opacity="0.5" />
+      <stop offset="0.58" stop-color="#689EF0" stop-opacity="0.85" />
+      <stop offset="1" stop-color="#1161D9" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="orbit-tint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#80C5FF" stop-opacity="0.03" />
+      <stop offset="0.75" stop-color="#89C4F7" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#ABD7FC" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="medallion" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A8CF0" stop-opacity="1" />
+      <stop offset="0.56" stop-color="#0867D9" stop-opacity="1" />
+      <stop offset="1" stop-color="#0047BF" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="section" x1="0" y1="0" x2="1" y2="0.18">
+      <stop offset="0" stop-color="#197FE8" stop-opacity="1" />
+      <stop offset="1" stop-color="#0046C5" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="market" x1="0" y1="0" x2="1" y2="0.14">
+      <stop offset="0" stop-color="#6BC9F4" stop-opacity="1" />
+      <stop offset="0.29" stop-color="#128FE6" stop-opacity="1" />
+      <stop offset="1" stop-color="#0060D1" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.99" />
+      <stop offset="1" stop-color="#F3F8FE" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="outline" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2D73E0" stop-opacity="0.93" />
+      <stop offset="1" stop-color="#C5DBF8" stop-opacity="0.42" />
+    </linearGradient>
+    <linearGradient id="fine-ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D4F5FF" stop-opacity="0.89" />
+      <stop offset="1" stop-color="#9FDFFF" stop-opacity="0" />
+    </linearGradient>
+    <filter id="body-light" x="-75%" y="-100%" width="250%" height="310%">
+      <feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#0084E6" flood-opacity="0.51" />
+    </filter>
+    <filter id="ring-lift" x="-75%" y="-100%" width="250%" height="310%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#65ACF3" flood-opacity="0.28" />
+    </filter>
+    <filter id="card-lift" x="-75%" y="-100%" width="250%" height="310%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#5887CB" flood-opacity="0.18" />
+    </filter>
+    <filter id="blue-lift" x="-75%" y="-100%" width="250%" height="310%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#3578D4" flood-opacity="0.34" />
+    </filter>
+  </defs>
+  <g id="header-title" data-safe-area="110,48,1310,77">
+    <text x="110" y="64" font-family="Microsoft YaHei" font-size="34" font-weight="700" fill="#111214" text-anchor="start">发展目标 / 目标达成路径</text>
+  </g>
+  <g id="body-content" data-safe-area="76,140,1448,710">
+    <g id="directional-motifs">
+      <path d="M 333,291 C 377,269 418,226 430,199 L 411,194 L 479,158 L 489,231 L 471,216 C 438,250 406,277 333,291 Z" fill="url(#rail)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 1267,291 C 1223,269 1182,226 1170,199 L 1189,194 L 1121,158 L 1111,231 L 1129,216 C 1162,250 1194,277 1267,291 Z" fill="url(#rail)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 659 219 L 800 143 L 941 219 L 864 219 L 864 245 L 736 245 L 736 219 Z" fill="#ECF5FC" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.72" />
+    </g>
+    <g id="orbits-behind-arrow">
+      <ellipse cx="800" cy="295" rx="309" ry="42" fill="url(#orbit-tint)" id="metrics-orbit" stroke="url(#rim-top)" stroke-width="2.8" />
+      <ellipse cx="800" cy="435" rx="367" ry="54" fill="url(#orbit-tint)" id="capabilities-orbit" stroke="url(#rim)" stroke-width="3.25" />
+      <ellipse cx="800" cy="573" rx="496" ry="48" fill="url(#orbit-tint)" id="markets-orbit" stroke="url(#rim)" stroke-width="3.45" />
+      <ellipse cx="800" cy="745" rx="695" ry="50" fill="url(#orbit-tint)" id="outcomes-orbit" stroke="url(#rim)" stroke-width="4.8" filter="url(#ring-lift)" />
+      <path d="M 105 756 C 114 780 431 802 800 802 C 1169 802 1486 780 1495 756" fill="none" stroke="url(#rim)" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round" id="outcomes-front-edge" />
+      <circle cx="509" cy="468" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="509" cy="468" r="2.75" fill="#0789EC" />
+      <circle cx="648" cy="484" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="648" cy="484" r="2.75" fill="#0789EC" />
+      <circle cx="952" cy="484" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="952" cy="484" r="2.75" fill="#0789EC" />
+      <circle cx="1091" cy="468" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="1091" cy="468" r="2.75" fill="#0789EC" />
+      <circle cx="402" cy="602" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="402" cy="602" r="2.75" fill="#0789EC" />
+      <circle cx="555" cy="615" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="555" cy="615" r="2.75" fill="#0789EC" />
+      <circle cx="1045" cy="615" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="1045" cy="615" r="2.75" fill="#0789EC" />
+      <circle cx="1198" cy="602" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="1198" cy="602" r="2.75" fill="#0789EC" />
+      <circle cx="204" cy="771" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="204" cy="771" r="2.75" fill="#0789EC" />
+      <circle cx="345" cy="782" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="345" cy="782" r="2.75" fill="#0789EC" />
+      <circle cx="492" cy="792" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="492" cy="792" r="2.75" fill="#0789EC" />
+      <circle cx="1108" cy="792" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="1108" cy="792" r="2.75" fill="#0789EC" />
+      <circle cx="1255" cy="782" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="1255" cy="782" r="2.75" fill="#0789EC" />
+      <circle cx="1396" cy="771" r="5" fill="#F3FAFF" filter="url(#card-lift)" />
+      <circle cx="1396" cy="771" r="2.75" fill="#0789EC" />
+    </g>
+    <g id="ascending-arrow">
+      <path d="M 800 148 L 892 256 L 856 256 C 859 376 882 483 919 570 C 957 666 1023 749 1157 828 L 443 828 C 577 749 643 666 681 570 C 718 483 741 376 744 256 L 708 256 Z" fill="url(#arrow-main)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" filter="url(#body-light)" id="ascending-arrow-base" />
+      <path d="M 800 148 L 892 256 L 856 256 C 859 376 882 483 919 570 C 957 666 1023 749 1157 828 L 443 828 C 577 749 643 666 681 570 C 718 483 741 376 744 256 L 708 256 Z" fill="url(#arrow-edge)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 443 828 C 551 761 643 737 800 681 C 957 737 1049 761 1157 828 Z" fill="url(#arrow-base)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 687 601 C 722 511 740 391 746 293 L 763 285 C 759 384 731 547 687 601 Z" fill="url(#arrow-reflection)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 764 333 Q 760 400 746 438" fill="none" stroke="url(#fine-ray)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="764" cy="333" r="2.8" fill="#CEF4FF" />
+      <path d="M 842 404 Q 850 458 868 494" fill="none" stroke="url(#fine-ray)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="842" cy="404" r="2.8" fill="#CEF4FF" />
+      <text x="800" y="591" font-family="Microsoft YaHei" font-size="76" font-weight="900" fill="#FFFFFF" text-anchor="middle">120%</text>
+      <text x="800" y="628" font-family="Microsoft YaHei" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">年度经营目标达成</text>
+      <text x="800" y="759" font-family="Microsoft YaHei" font-size="37" font-weight="700" fill="#FFFFFF" text-anchor="middle">京东方</text>
+      <line x1="646" y1="777" x2="954" y2="777" stroke="#BFDFFF" stroke-width="1.1" stroke-opacity="0.64" />
+      <line x1="646" y1="818" x2="954" y2="818" stroke="#BFDFFF" stroke-width="1.1" stroke-opacity="0.64" />
+      <text x="800" y="805" font-family="Microsoft YaHei" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">成为全球显示领域的领导者</text>
+    </g>
+    <g id="growth">
+      <rect x="85" y="166" width="230" height="380" rx="17" fill="#FFFFFF" stroke="url(#outline)" stroke-width="1.5" />
+      <rect x="111" y="184" width="178" height="50" rx="25" fill="url(#section)" filter="url(#blue-lift)" />
+      <text x="200" y="216" font-family="Microsoft YaHei" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">业务增长</text>
+      <g id="growth-1" data-text-area="100,254,200,55">
+        <rect x="97" y="251" width="206" height="60" rx="10" fill="url(#card)" stroke="#E6EFFB" stroke-width="0.8" filter="url(#card-lift)" />
+        <text x="200" y="275" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">显示器件</text>
+        <text x="200" y="298" font-family="Microsoft YaHei" font-size="14.7" font-weight="600" fill="#111214" text-anchor="middle">出货面积 +15%</text>
+      </g>
+      <g id="growth-2" data-text-area="100,325,200,55">
+        <rect x="97" y="322" width="206" height="60" rx="10" fill="url(#card)" stroke="#E6EFFB" stroke-width="0.8" filter="url(#card-lift)" />
+        <text x="200" y="346" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">智能终端</text>
+        <text x="200" y="369" font-family="Microsoft YaHei" font-size="14.7" font-weight="600" fill="#111214" text-anchor="middle">业务收入 +25%</text>
+      </g>
+      <g id="growth-3" data-text-area="100,396,200,55">
+        <rect x="97" y="393" width="206" height="60" rx="10" fill="url(#card)" stroke="#E6EFFB" stroke-width="0.8" filter="url(#card-lift)" />
+        <text x="200" y="417" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">物联解决方案</text>
+        <text x="200" y="440" font-family="Microsoft YaHei" font-size="14.7" font-weight="600" fill="#111214" text-anchor="middle">项目落地 +30%</text>
+      </g>
+      <g id="growth-4" data-text-area="100,467,200,55">
+        <rect x="97" y="464" width="206" height="60" rx="10" fill="url(#card)" stroke="#E6EFFB" stroke-width="0.8" filter="url(#card-lift)" />
+        <text x="200" y="488" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">新业务拓展</text>
+        <text x="200" y="511" font-family="Microsoft YaHei" font-size="14.7" font-weight="600" fill="#111214" text-anchor="middle">收入占比提升至 10%+</text>
+      </g>
+    </g>
+    <g id="strategy">
+      <rect x="1285" y="166" width="230" height="380" rx="17" fill="#FFFFFF" stroke="url(#outline)" stroke-width="1.5" />
+      <rect x="1311" y="184" width="178" height="50" rx="25" fill="url(#section)" filter="url(#blue-lift)" />
+      <text x="1400" y="216" font-family="Microsoft YaHei" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">战略支撑</text>
+      <g id="strategy-1" data-text-area="1300,254,200,55">
+        <rect x="1297" y="251" width="206" height="60" rx="10" fill="url(#card)" stroke="#E6EFFB" stroke-width="0.8" filter="url(#card-lift)" />
+        <text x="1400" y="275" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">技术引领</text>
+        <text x="1400" y="298" font-family="Microsoft YaHei" font-size="14.7" font-weight="600" fill="#111214" text-anchor="middle">新技术量产与产品迭代</text>
+      </g>
+      <g id="strategy-2" data-text-area="1300,325,200,55">
+        <rect x="1297" y="322" width="206" height="60" rx="10" fill="url(#card)" stroke="#E6EFFB" stroke-width="0.8" filter="url(#card-lift)" />
+        <text x="1400" y="346" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">智造升级</text>
+        <text x="1400" y="369" font-family="Microsoft YaHei" font-size="14.7" font-weight="600" fill="#111214" text-anchor="middle">智能化水平提升 30%</text>
+      </g>
+      <g id="strategy-3" data-text-area="1300,396,200,55">
+        <rect x="1297" y="393" width="206" height="60" rx="10" fill="url(#card)" stroke="#E6EFFB" stroke-width="0.8" filter="url(#card-lift)" />
+        <text x="1400" y="417" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">绿色低碳</text>
+        <text x="1400" y="440" font-family="Microsoft YaHei" font-size="14.7" font-weight="600" fill="#111214" text-anchor="middle">单位能耗下降 15%</text>
+      </g>
+      <g id="strategy-4" data-text-area="1300,467,200,55">
+        <rect x="1297" y="464" width="206" height="60" rx="10" fill="url(#card)" stroke="#E6EFFB" stroke-width="0.8" filter="url(#card-lift)" />
+        <text x="1400" y="488" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">全球化布局</text>
+        <text x="1400" y="511" font-family="Microsoft YaHei" font-size="14.7" font-weight="600" fill="#111214" text-anchor="middle">海外业务占比提升至 35%</text>
+      </g>
+    </g>
+    <g id="strategic-targets">
+      <g id="target-1" data-text-area="521,261,154,38">
+        <rect x="516" y="257" width="164" height="44" rx="22" fill="url(#card)" stroke="#E4EEFD" stroke-width="0.85" filter="url(#blue-lift)" />
+        <text x="598.0" y="284" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#003E8A" text-anchor="middle">业务规模 +20%</text>
+      </g>
+      <g id="target-2" data-text-area="709,261,182,38">
+        <rect x="704" y="257" width="192" height="44" rx="22" fill="url(#card)" stroke="#E4EEFD" stroke-width="0.85" filter="url(#blue-lift)" />
+        <text x="800.0" y="284" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#003E8A" text-anchor="middle">战略目标达成 120%</text>
+      </g>
+      <g id="target-3" data-text-area="925,261,154,38">
+        <rect x="920" y="257" width="164" height="44" rx="22" fill="url(#card)" stroke="#E4EEFD" stroke-width="0.85" filter="url(#blue-lift)" />
+        <text x="1002.0" y="284" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#003E8A" text-anchor="middle">市场份额 +15%</text>
+      </g>
+    </g>
+    <g id="capability-medallions">
+      <g id="显示">
+        <circle cx="515" cy="393" r="52" fill="#E5F2FF" fill-opacity="0.66" stroke="#82B7F1" stroke-width="1.2" />
+        <circle cx="515" cy="393" r="43" fill="url(#medallion)" filter="url(#blue-lift)" />
+        <g><path d="M 502.62500 369.00000 L 527.37500 369.00000 L 527.37500 385.50000 L 502.62500 385.50000 Z M 512.25000 385.50000 L 510.87500 391.00000 M 517.75000 385.50000 L 519.12500 391.00000 M 509.50000 391.00000 L 520.50000 391.00000" fill="none" stroke="#FFFFFF" stroke-width="2.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="515" y="418" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">显示</text>
+      </g>
+      <g id="物联">
+        <circle cx="650" cy="407" r="52" fill="#E5F2FF" fill-opacity="0.66" stroke="#82B7F1" stroke-width="1.2" />
+        <circle cx="650" cy="407" r="43" fill="url(#medallion)" filter="url(#blue-lift)" />
+        <g><path d="M 637.62500 388.50000 L 650.00000 381.62500 L 662.37500 388.50000 L 650.00000 395.37500 Z M 637.62500 394.00000 L 650.00000 400.87500 L 662.37500 394.00000 M 637.62500 399.50000 L 650.00000 406.37500 L 662.37500 399.50000" fill="none" stroke="#FFFFFF" stroke-width="2.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="650" y="432" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">物联</text>
+      </g>
+      <g id="智造">
+        <circle cx="950" cy="407" r="52" fill="#E5F2FF" fill-opacity="0.66" stroke="#82B7F1" stroke-width="1.2" />
+        <circle cx="950" cy="407" r="43" fill="url(#medallion)" filter="url(#blue-lift)" />
+        <g><path d="M 941.75000 385.75000 L 958.25000 385.75000 L 958.25000 402.25000 L 941.75000 402.25000 Z M 945.87500 389.87500 L 954.12500 389.87500 L 954.12500 398.12500 L 945.87500 398.12500 Z M 945.87500 381.62500 L 945.87500 385.75000 M 950.00000 381.62500 L 950.00000 385.75000 M 954.12500 381.62500 L 954.12500 385.75000 M 945.87500 402.25000 L 945.87500 406.37500 M 950.00000 402.25000 L 950.00000 406.37500 M 954.12500 402.25000 L 954.12500 406.37500 M 937.62500 389.87500 L 941.75000 389.87500 M 937.62500 394.00000 L 941.75000 394.00000 M 937.62500 398.12500 L 941.75000 398.12500 M 958.25000 389.87500 L 962.37500 389.87500 M 958.25000 394.00000 L 962.37500 394.00000 M 958.25000 398.12500 L 962.37500 398.12500" fill="none" stroke="#FFFFFF" stroke-width="2.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="950" y="432" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">智造</text>
+      </g>
+      <g id="绿色">
+        <circle cx="1085" cy="393" r="52" fill="#E5F2FF" fill-opacity="0.66" stroke="#82B7F1" stroke-width="1.2" />
+        <circle cx="1085" cy="393" r="43" fill="url(#medallion)" filter="url(#blue-lift)" />
+        <g><path d="M 1075.37500 388.25000 C 1071.25000 377.25000 1079.50000 370.37500 1087.75000 370.37500 C 1091.87500 370.37500 1096.00000 369.00000 1098.75000 366.25000 C 1098.75000 381.37500 1091.87500 391.00000 1079.50000 389.62500 M 1074.00000 393.75000 C 1079.50000 384.12500 1086.37500 380.00000 1093.25000 374.50000" fill="none" stroke="#FFFFFF" stroke-width="2.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1085" y="418" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">绿色</text>
+      </g>
+    </g>
+    <g id="markets">
+      <g id="market-1" data-text-area="418,487,112,83">
+        <rect x="414" y="483" width="120" height="33" rx="16.5" fill="url(#market)" filter="url(#blue-lift)" />
+        <rect x="414" y="520" width="120" height="53" rx="10" fill="url(#card)" stroke="#E4F2FD" stroke-width="1" filter="url(#card-lift)" />
+        <text x="474.0" y="505" font-family="Microsoft YaHei" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">国内市场</text>
+        <text x="474.0" y="541" font-family="Microsoft YaHei" font-size="14.5" font-weight="700" fill="#003E8A" text-anchor="middle">显示业务收入</text>
+        <text x="474.0" y="562" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">+18%</text>
+      </g>
+      <g id="market-2" data-text-area="555,497,112,83">
+        <rect x="551" y="493" width="120" height="33" rx="16.5" fill="url(#market)" filter="url(#blue-lift)" />
+        <rect x="551" y="530" width="120" height="53" rx="10" fill="url(#card)" stroke="#E4F2FD" stroke-width="1" filter="url(#card-lift)" />
+        <text x="611.0" y="515" font-family="Microsoft YaHei" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">IT/创新市场</text>
+        <text x="611.0" y="551" font-family="Microsoft YaHei" font-size="14.5" font-weight="700" fill="#003E8A" text-anchor="middle">产值规模</text>
+        <text x="611.0" y="572" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">+30%</text>
+      </g>
+      <g id="market-3" data-text-area="925,497,112,83">
+        <rect x="921" y="493" width="120" height="33" rx="16.5" fill="url(#market)" filter="url(#blue-lift)" />
+        <rect x="921" y="530" width="120" height="53" rx="10" fill="url(#card)" stroke="#E4F2FD" stroke-width="1" filter="url(#card-lift)" />
+        <text x="981.0" y="515" font-family="Microsoft YaHei" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">海外市场</text>
+        <text x="981.0" y="551" font-family="Microsoft YaHei" font-size="14.5" font-weight="700" fill="#003E8A" text-anchor="middle">客户覆盖</text>
+        <text x="981.0" y="572" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">+25%</text>
+      </g>
+      <g id="market-4" data-text-area="1062,487,112,83">
+        <rect x="1058" y="483" width="120" height="33" rx="16.5" fill="url(#market)" filter="url(#blue-lift)" />
+        <rect x="1058" y="520" width="120" height="53" rx="10" fill="url(#card)" stroke="#E4F2FD" stroke-width="1" filter="url(#card-lift)" />
+        <text x="1118.0" y="505" font-family="Microsoft YaHei" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">新兴应用</text>
+        <text x="1118.0" y="541" font-family="Microsoft YaHei" font-size="14.5" font-weight="700" fill="#003E8A" text-anchor="middle">重点场景落地</text>
+        <text x="1118.0" y="562" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#003E8A" text-anchor="middle">10+</text>
+      </g>
+    </g>
+    <g id="outcomes">
+      <g id="经营达成">
+        <circle cx="204" cy="698" r="56" fill="#E5F2FF" fill-opacity="0.66" stroke="#82B7F1" stroke-width="1.2" />
+        <circle cx="204" cy="698" r="47" fill="url(#medallion)" filter="url(#blue-lift)" />
+        <g><path d="M 192.66667 673.66667 L 192.66667 696.33333 L 215.33333 696.33333 M 196.91667 689.25000 L 204.00000 682.16667 L 208.25000 686.41667 L 215.33333 677.91667 M 209.66667 677.91667 L 215.33333 677.91667 L 215.33333 683.58333" fill="none" stroke="#FFFFFF" stroke-width="2.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="204" y="723" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">经营达成</text>
+      </g>
+      <g id="项目落地">
+        <circle cx="345" cy="709" r="56" fill="#E5F2FF" fill-opacity="0.66" stroke="#82B7F1" stroke-width="1.2" />
+        <circle cx="345" cy="709" r="47" fill="url(#medallion)" filter="url(#blue-lift)" />
+        <g><path d="M 356.33333 696.00000 C 356.33333 702.25923 351.25923 707.33333 345.00000 707.33333 C 338.74077 707.33333 333.66667 702.25923 333.66667 696.00000 C 333.66667 689.74077 338.74077 684.66667 345.00000 684.66667 M 352.08333 696.00000 C 352.08333 699.91202 348.91202 703.08333 345.00000 703.08333 C 341.08798 703.08333 337.91667 699.91202 337.91667 696.00000 C 337.91667 692.08798 341.08798 688.91667 345.00000 688.91667 M 345.00000 696.00000 L 356.33333 684.66667 M 350.66667 684.66667 L 356.33333 684.66667 L 356.33333 690.33333" fill="none" stroke="#FFFFFF" stroke-width="2.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="345" y="734" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">项目落地</text>
+      </g>
+      <g id="盈利提升">
+        <circle cx="492" cy="711" r="56" fill="#E5F2FF" fill-opacity="0.66" stroke="#82B7F1" stroke-width="1.2" />
+        <circle cx="492" cy="711" r="47" fill="url(#medallion)" filter="url(#blue-lift)" />
+        <g><path d="M 480.66667 690.91667 C 480.66667 685.25000 503.33333 685.25000 503.33333 690.91667 C 503.33333 696.58333 480.66667 696.58333 480.66667 690.91667 Z M 480.66667 690.91667 L 480.66667 705.08333 C 480.66667 710.75000 503.33333 710.75000 503.33333 705.08333 L 503.33333 690.91667 M 480.66667 698.00000 C 480.66667 703.66667 503.33333 703.66667 503.33333 698.00000" fill="none" stroke="#FFFFFF" stroke-width="2.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="492" y="736" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">盈利提升</text>
+      </g>
+      <g id="市场拓展">
+        <circle cx="1108" cy="711" r="56" fill="#E5F2FF" fill-opacity="0.66" stroke="#82B7F1" stroke-width="1.2" />
+        <circle cx="1108" cy="711" r="47" fill="url(#medallion)" filter="url(#blue-lift)" />
+        <g><path d="M 1108.00000 688.08333 L 1098.08333 706.50000 L 1117.91667 706.50000 Z M 1110.83333 688.08333 C 1110.83333 689.64814 1109.56481 690.91667 1108.00000 690.91667 C 1106.43519 690.91667 1105.16667 689.64814 1105.16667 688.08333 C 1105.16667 686.51853 1106.43519 685.25000 1108.00000 685.25000 C 1109.56481 685.25000 1110.83333 686.51853 1110.83333 688.08333 Z M 1100.91667 706.50000 C 1100.91667 708.06481 1099.64814 709.33333 1098.08333 709.33333 C 1096.51853 709.33333 1095.25000 708.06481 1095.25000 706.50000 C 1095.25000 704.93519 1096.51853 703.66667 1098.08333 703.66667 C 1099.64814 703.66667 1100.91667 704.93519 1100.91667 706.50000 Z M 1120.75000 706.50000 C 1120.75000 708.06481 1119.48147 709.33333 1117.91667 709.33333 C 1116.35186 709.33333 1115.08333 708.06481 1115.08333 706.50000 C 1115.08333 704.93519 1116.35186 703.66667 1117.91667 703.66667 C 1119.48147 703.66667 1120.75000 704.93519 1120.75000 706.50000 Z" fill="none" stroke="#FFFFFF" stroke-width="2.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1108" y="736" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">市场拓展</text>
+      </g>
+      <g id="客户满意">
+        <circle cx="1255" cy="709" r="56" fill="#E5F2FF" fill-opacity="0.66" stroke="#82B7F1" stroke-width="1.2" />
+        <circle cx="1255" cy="709" r="47" fill="url(#medallion)" filter="url(#blue-lift)" />
+        <g><path d="M 1259.25000 690.33333 C 1259.25000 692.68054 1257.34721 694.58333 1255.00000 694.58333 C 1252.65279 694.58333 1250.75000 692.68054 1250.75000 690.33333 C 1250.75000 687.98612 1252.65279 686.08333 1255.00000 686.08333 C 1257.34721 686.08333 1259.25000 687.98612 1259.25000 690.33333 Z M 1245.08333 707.33333 L 1245.08333 704.50000 C 1245.08333 698.83333 1264.91667 698.83333 1264.91667 704.50000 L 1264.91667 707.33333 M 1243.66667 697.41667 C 1239.41667 696.00000 1239.41667 690.33333 1245.08333 688.91667 M 1266.33333 697.41667 C 1270.58333 696.00000 1270.58333 690.33333 1264.91667 688.91667" fill="none" stroke="#FFFFFF" stroke-width="2.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1255" y="734" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">客户满意</text>
+      </g>
+      <g id="品牌影响">
+        <circle cx="1396" cy="698" r="56" fill="#E5F2FF" fill-opacity="0.66" stroke="#82B7F1" stroke-width="1.2" />
+        <circle cx="1396" cy="698" r="47" fill="url(#medallion)" filter="url(#blue-lift)" />
+        <g><path d="M 1381.83333 680.75000 L 1387.50000 673.66667 L 1404.50000 673.66667 L 1410.16667 680.75000 L 1396.00000 697.75000 Z M 1381.83333 680.75000 L 1410.16667 680.75000 M 1387.50000 673.66667 L 1390.33333 680.75000 L 1396.00000 697.75000 L 1401.66667 680.75000 L 1404.50000 673.66667 M 1390.33333 680.75000 L 1396.00000 673.66667 L 1401.66667 680.75000" fill="none" stroke="#FFFFFF" stroke-width="2.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1396" y="723" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">品牌影响</text>
+      </g>
+    </g>
+  </g>
+</g>
+

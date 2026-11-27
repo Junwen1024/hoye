@@ -1,0 +1,33 @@
+<g id="generated-content" data-template="body">
+  <!-- Adapted from PPT Master templates/layouts/editorial_bleed/templates/09_full_statement.svg (MIT). See PPT-MASTER-LICENSE.txt. -->
+  <g id="header-title">
+    <text x="110" y="64" font-size="34" fill="#111214" font-weight="700" text-anchor="start">关键结论决策页</text>
+  </g>
+  <g id="body-content">
+    <defs>
+      <linearGradient id="main-tone" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#081B36" />
+        <stop offset="1" stop-color="#143962" />
+      </linearGradient>
+    </defs>
+    <rect x="108" y="146" width="1384" height="654" fill="url(#main-tone)" rx="22" />
+    <circle cx="1244" cy="463" r="222" fill="none" stroke="#49A4EB" stroke-opacity="0.2" stroke-width="1.5" />
+    <circle cx="1244" cy="463" r="186" fill="none" stroke="#49A4EB" stroke-opacity="0.29" stroke-width="1.5" />
+    <circle cx="1244" cy="463" r="149" fill="none" stroke="#49A4EB" stroke-opacity="0.42" stroke-width="1.5" />
+    <circle cx="1244" cy="463" r="110" fill="none" stroke="#49A4EB" stroke-opacity="0.58" stroke-width="1.5" />
+    <path d="M 1135 517 L 1205 447 L 1248 486 L 1343 385" fill="none" stroke="#3DD9EF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 1302 385 L 1343 385 L 1343 426" fill="none" stroke="#3DD9EF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="1135" cy="517" r="8" fill="#3DD9EF" />
+    <circle cx="1205" cy="447" r="8" fill="#3DD9EF" />
+    <circle cx="1248" cy="486" r="8" fill="#3DD9EF" />
+    <rect x="153" y="215" width="49" height="6" fill="#3DD9EF" rx="3" />
+    <text x="153" y="298" font-size="68" fill="#FFFFFF" font-weight="700" text-anchor="start">建议先试点，</text>
+    <text x="153" y="386" font-size="68" fill="#FFFFFF" font-weight="700" text-anchor="start">验证后再推广</text>
+    <text x="153" y="464" font-size="27" fill="#A7C8E6" font-weight="400" text-anchor="start">用两个生产站点验证流程效率与交付稳定性</text>
+    <line x1="153" y1="536" x2="924" y2="536" stroke="#547696" stroke-width="1" />
+    <text x="153" y="593" font-size="26" fill="#3DD9EF" font-weight="700" text-anchor="start">确认试点范围</text>
+    <text x="153" y="642" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="start">选取两个业务差异较大的站点</text>
+    <text x="552" y="593" font-size="26" fill="#3DD9EF" font-weight="700" text-anchor="start">设定扩围门槛</text>
+    <text x="552" y="642" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="start">达到目标后再提交推广方案</text>
+  </g>
+</g>

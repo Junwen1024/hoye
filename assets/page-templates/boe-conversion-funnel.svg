@@ -1,0 +1,69 @@
+<g id="generated-content" data-template="body">
+  <!-- Adapted from PPT Master templates/charts/funnel_chart.svg (MIT). See PPT-MASTER-LICENSE.txt. -->
+  <g id="header-title">
+    <text x="110" y="64" font-size="34" fill="#111214" font-weight="700" text-anchor="start">端到端转化漏斗</text>
+  </g>
+  <g id="body-content">
+    <defs>
+      <linearGradient id="main-tone" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" />
+        <stop offset="1" stop-color="#F1F7FE" />
+      </linearGradient>
+      <linearGradient id="funnel-0" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#0D4EAA" />
+        <stop offset="1" stop-color="#287CEB" />
+      </linearGradient>
+      <linearGradient id="funnel-1" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#126CB8" />
+        <stop offset="1" stop-color="#2A9EE9" />
+      </linearGradient>
+      <linearGradient id="funnel-2" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#087E92" />
+        <stop offset="1" stop-color="#28BAAF" />
+      </linearGradient>
+      <linearGradient id="funnel-3" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#168574" />
+        <stop offset="1" stop-color="#44C9A3" />
+      </linearGradient>
+      <linearGradient id="funnel-4" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#4771C2" />
+        <stop offset="1" stop-color="#7BA2F8" />
+      </linearGradient>
+    </defs>
+    <rect x="108" y="146" width="1384" height="654" fill="url(#main-tone)" rx="22" stroke="#DCE8F5" />
+    <text x="150" y="211" font-size="38" fill="#102846" font-weight="700" text-anchor="start">漏斗复盘：哪个阶段流失最多？</text>
+    <text x="151" y="251" font-size="21" fill="#506B8B" font-weight="400" text-anchor="start">从触达到成交，漏斗每段的上缘宽度与阶段数量成正比</text>
+    <line x1="168" y1="360" x2="1100" y2="360" stroke="#DFE9F3" stroke-width="1" />
+    <text x="174" y="335" font-size="24" fill="#102846" font-weight="600" text-anchor="start">触达</text>
+    <polygon points="401.00,306.00 971.00,306.00 931.10,347.00 440.90,347.00" fill="url(#funnel-0)" />
+    <text x="1097" y="335" font-size="27" fill="#193556" font-weight="700" text-anchor="end">12,000</text>
+    <line x1="168" y1="442" x2="1100" y2="442" stroke="#DFE9F3" stroke-width="1" />
+    <text x="174" y="417" font-size="24" fill="#102846" font-weight="600" text-anchor="start">有效线索</text>
+    <polygon points="543.50,388.00 828.50,388.00 808.55,429.00 563.45,429.00" fill="url(#funnel-1)" />
+    <text x="1097" y="417" font-size="27" fill="#193556" font-weight="700" text-anchor="end">6,000</text>
+    <line x1="168" y1="524" x2="1100" y2="524" stroke="#DFE9F3" stroke-width="1" />
+    <text x="174" y="499" font-size="24" fill="#102846" font-weight="600" text-anchor="start">方案评审</text>
+    <polygon points="614.75,470.00 757.25,470.00 747.27,511.00 624.73,511.00" fill="url(#funnel-2)" />
+    <text x="1097" y="499" font-size="27" fill="#193556" font-weight="700" text-anchor="end">3,000</text>
+    <line x1="168" y1="606" x2="1100" y2="606" stroke="#DFE9F3" stroke-width="1" />
+    <text x="174" y="581" font-size="24" fill="#102846" font-weight="600" text-anchor="start">确认意向</text>
+    <polygon points="643.25,552.00 728.75,552.00 722.76,593.00 649.24,593.00" fill="url(#funnel-3)" />
+    <text x="1097" y="581" font-size="27" fill="#193556" font-weight="700" text-anchor="end">1,800</text>
+    <line x1="168" y1="688" x2="1100" y2="688" stroke="#DFE9F3" stroke-width="1" />
+    <text x="174" y="663" font-size="24" fill="#102846" font-weight="600" text-anchor="start">签约</text>
+    <polygon points="657.50,634.00 714.50,634.00 710.51,675.00 661.49,675.00" fill="url(#funnel-4)" />
+    <text x="1097" y="663" font-size="27" fill="#193556" font-weight="700" text-anchor="end">1,200</text>
+    <rect x="1140" y="303" width="294" height="400" fill="#102E52" rx="18" />
+    <text x="1172" y="359" font-size="23" fill="#A7C8E6" font-weight="600" text-anchor="start">相邻阶段转化率</text>
+    <text x="1173" y="423" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="start">1 → 2</text>
+    <text x="1400" y="423" font-size="29" fill="#3DD9EF" font-weight="700" text-anchor="end">50%</text>
+    <text x="1173" y="480" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="start">2 → 3</text>
+    <text x="1400" y="480" font-size="29" fill="#3DD9EF" font-weight="700" text-anchor="end">50%</text>
+    <text x="1173" y="537" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="start">3 → 4</text>
+    <text x="1400" y="537" font-size="29" fill="#3DD9EF" font-weight="700" text-anchor="end">60%</text>
+    <text x="1173" y="594" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="start">4 → 5</text>
+    <text x="1400" y="594" font-size="29" fill="#3DD9EF" font-weight="700" text-anchor="end">67%</text>
+    <text x="1173" y="672" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="start">总转化率 10%</text>
+    <text x="151" y="773" font-size="18" fill="#506B8B" font-weight="400" text-anchor="start">示例数据。总转化率 = 签约数 ÷ 触达数。</text>
+  </g>
+</g>

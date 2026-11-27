@@ -1,0 +1,218 @@
+[
+  {
+    "id": "boe-company-overview",
+    "name": "企业定位与业务战略",
+    "category": "企业概览",
+    "tags": "企业介绍 核心业务 战略方向 三栏",
+    "description": "适合用业务、指标和战略三栏介绍企业。 本页文字和数据为示例。",
+    "group": "综合汇报"
+  },
+  {
+    "id": "boe-goal-roadmap",
+    "name": "发展目标与达成路径",
+    "category": "战略规划",
+    "tags": "目标 路径 箭头 层级",
+    "description": "适合呈现年度目标、路径、支撑和成果。 本页文字和数据为示例。",
+    "group": "战略规划"
+  },
+  {
+    "id": "boe-supply-chain-operations",
+    "name": "供应链运营分析与优化策略",
+    "category": "供应链运营",
+    "tags": "分析 优化 指标 闭环 双栏",
+    "description": "适合将运营分析项与优化动作配对，并列出衡量指标。 本页文字和数据为示例。",
+    "group": "综合汇报"
+  },
+  {
+    "id": "boe-supply-growth-hierarchy",
+    "name": "供应链运营与增长层级分析",
+    "category": "供应链运营",
+    "tags": "增长 层级 协同 平台",
+    "description": "适合从能力底座到业务增长逐层介绍运营体系。 本页文字和数据为示例。",
+    "group": "综合汇报"
+  },
+  {
+    "id": "boe-supply-chain-strategy-blueprint",
+    "name": "供应链智能化战略蓝图",
+    "category": "战略规划",
+    "tags": "战略屋 目标 路径 举措 能力",
+    "description": "适合展示从愿景、目标到重点举措和能力底座的战略屋。 本页文字和数据为示例。",
+    "group": "战略规划"
+  },
+  {
+    "id": "boe-supply-chain-pyramid",
+    "name": "供应链数智化金字塔",
+    "category": "战略规划",
+    "tags": "金字塔 战略目标 任务 能力",
+    "description": "适合用四层金字塔串联愿景、目标、任务和能力。 本页文字和数据为示例。",
+    "group": "战略规划"
+  },
+  {
+    "id": "boe-project-milestone-timeline",
+    "name": "项目里程碑时间轴",
+    "category": "项目进展",
+    "tags": "时间轴 里程碑 项目进度 周报",
+    "description": "用于按顺序汇报关键节点、完成状态和下一步。更换日期后可移动对应节点。",
+    "group": "项目与流程"
+  },
+  {
+    "id": "boe-project-gantt",
+    "name": "项目计划甘特图",
+    "category": "项目进展",
+    "tags": "甘特图 排期 任务 计划",
+    "description": "用于按周展示任务跨度、责任方和当前进度线。排期变化时可拖动任务条。",
+    "group": "项目与流程"
+  },
+  {
+    "id": "boe-cross-team-swimlane",
+    "name": "跨部门协同泳道图",
+    "category": "流程图",
+    "tags": "泳道图 流程 职责 跨部门 交接",
+    "description": "用于展示多个角色的职责与交接。流程变化时可移动节点并调整箭头。",
+    "group": "项目与流程"
+  },
+  {
+    "id": "boe-delivery-fishbone",
+    "name": "交付延期鱼骨图",
+    "category": "问题复盘",
+    "tags": "鱼骨图 鱼刺图 因果分析 石川图 根因",
+    "description": "用于围绕结果梳理候选原因，再用记录核验。原因卡片和分支可编辑。",
+    "group": "风险与复盘"
+  },
+  {
+    "id": "boe-project-risk-matrix",
+    "name": "项目风险矩阵",
+    "category": "风险管理",
+    "tags": "风险矩阵 概率 影响 优先级 风险评估",
+    "description": "用于按概率和影响判断处置优先级。重新评估后可移动风险标签。",
+    "group": "风险与复盘"
+  },
+  {
+    "id": "boe-supply-chain-okr",
+    "name": "供应链目标、策略与执行协同体系（OKR）",
+    "category": "战略规划",
+    "tags": "OKR 目标 策略 执行 供应链 协同 量化指标",
+    "description": "用于串联五项 OKR、四项策略与三层协同生态。目标数值为示例，复用时请核对指标方向和阈值。",
+    "group": "战略规划"
+  },
+  {
+    "id": "boe-grouped-column",
+    "name": "分组柱状图",
+    "category": "数据对比",
+    "tags": "柱状图 分组 对比 季度 部门",
+    "description": "按季度对比不同业务单元的指标。图表内为示例数据，复用后通过“编辑图表数据”替换。",
+    "group": "数据图表"
+  },
+  {
+    "id": "boe-monthly-line",
+    "name": "趋势折线图",
+    "category": "时间趋势",
+    "tags": "折线图 趋势 月度 时间序列",
+    "description": "比较同一时间范围内两项指标的变化。图表内为示例数据，复用后通过“编辑图表数据”替换。",
+    "group": "数据图表"
+  },
+  {
+    "id": "boe-share-pie",
+    "name": "构成占比饼图",
+    "category": "构成占比",
+    "tags": "饼图 占比 结构 份额 预算",
+    "description": "展示各类别在整体中的占比。图表内为示例数据，复用后通过“编辑图表数据”替换。",
+    "group": "数据图表"
+  },
+  {
+    "id": "boe-option-comparison-matrix",
+    "name": "方案对比矩阵",
+    "category": "方案对比",
+    "tags": "矩阵 方案选型 成本 决策 对标",
+    "description": "把多个方案放在同一组维度下比较，可高亮重点方案。文字与数字为示例。",
+    "group": "表格与对比"
+  },
+  {
+    "id": "boe-operating-metrics-table",
+    "name": "运营指标表",
+    "category": "指标看板",
+    "tags": "指标 KPI 当前值 目标值 环比 运营",
+    "description": "用于周报或月报，逐项列出实际值、目标值、环比和达标状态。文字与数字为示例。",
+    "group": "表格与对比"
+  },
+  {
+    "id": "boe-resource-flow-sankey",
+    "name": "资源流向桑基图",
+    "category": "资源配置",
+    "tags": "桑基图 流向 投入 资源 分配",
+    "description": "用流带宽度展示投入如何分配到项目和产出。数据为示例，更新后需同步调整流带。",
+    "group": "高阶图示"
+  },
+  {
+    "id": "boe-profit-bridge-waterfall",
+    "name": "利润变动瀑布图",
+    "category": "经营分析",
+    "tags": "瀑布图 利润桥 贡献 差异 归因",
+    "description": "拆解期初至期末的利润增减。数据为示例，更新后需同步调整柱高和连接线。",
+    "group": "高阶图示"
+  },
+  {
+    "id": "boe-capability-radar",
+    "name": "能力成熟度雷达图",
+    "category": "能力评估",
+    "tags": "雷达图 能力 成熟度 现状 目标 差距",
+    "description": "在同一评分尺度下比较现状和目标，定位最需要补齐的能力。更换评分后需同步调整顶点。",
+    "group": "高阶图示"
+  },
+  {
+    "id": "boe-conversion-funnel",
+    "name": "端到端转化漏斗",
+    "category": "转化分析",
+    "tags": "漏斗 转化 流失 阶段 线索",
+    "description": "比较各阶段规模和相邻转化率，定位主要流失点。更换示例数据后需同步调整图形。",
+    "group": "高阶图示"
+  },
+  {
+    "id": "boe-portfolio-sunburst",
+    "name": "组合构成旭日图",
+    "category": "构成占比",
+    "tags": "旭日图 层级 构成 组合 收入",
+    "description": "内环展示一级类别，外环展示各类别下的细分项目。更换比例后需同步调整扇区。",
+    "group": "高阶图示"
+  },
+  {
+    "id": "boe-workload-heatmap",
+    "name": "工作负荷热力图",
+    "category": "运营分析",
+    "tags": "热力图 峰值 负荷 排班 时段",
+    "description": "按日期与时段扫描高负荷区域。示例值变更后，按图例调整对应色块。",
+    "group": "高阶图示"
+  },
+  {
+    "id": "boe-portfolio-bubble",
+    "name": "项目组合气泡矩阵",
+    "category": "项目决策",
+    "tags": "气泡图 矩阵 优先级 价值 可行性 资源",
+    "description": "按可行性和价值定位项目，气泡面积表示资源需求。数据更新后需同步调整气泡位置和面积。",
+    "group": "高阶图示"
+  },
+  {
+    "id": "boe-hero-decision-brief",
+    "name": "关键结论决策页",
+    "category": "汇报版式",
+    "tags": "结论页 决策 摘要 大标题 试点",
+    "description": "用于决策汇报开场，突出一句主张和两项需要确认的行动。内容为可替换示例。",
+    "group": "高阶图示"
+  },
+  {
+    "id": "boe-strategy-triptych",
+    "name": "战略支柱三联页",
+    "category": "汇报版式",
+    "tags": "战略支柱 三联 行动路径 举措",
+    "description": "用于并列呈现三项重点举措，每项保留标题与两行解释。适合战略发布和年度规划。",
+    "group": "高阶图示"
+  },
+  {
+    "id": "boe-kpi-spark-dashboard",
+    "name": "深色 KPI 经营看板",
+    "category": "指标看板",
+    "tags": "驾驶舱 看板 KPI 趋势 达标 运营",
+    "description": "用四个指标卡呈现实际值、目标与近七期趋势。数据为示例，变化后需同步更新趋势线。",
+    "group": "高阶图示"
+  }
+]

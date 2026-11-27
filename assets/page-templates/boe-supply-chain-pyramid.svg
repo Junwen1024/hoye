@@ -1,0 +1,260 @@
+<g xmlns="http://www.w3.org/2000/svg" id="generated-content" data-template="body">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="0.75" stop-color="#F5FAFF" stop-opacity="1" />
+      <stop offset="1" stop-color="#EAF3FD" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="vision-panel-fill" x1="0" y1="0" x2="1" y2="0.04">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="0.57" stop-color="#F5FAFF" stop-opacity="1" />
+      <stop offset="1" stop-color="#8FBEF2" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="back-sweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CDE4FC" stop-opacity="0.65" />
+      <stop offset="1" stop-color="#EDF6FF" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="tier-bright" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#64B5FA" stop-opacity="1" />
+      <stop offset="0.46" stop-color="#2381E4" stop-opacity="1" />
+      <stop offset="1" stop-color="#0060D0" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="tier-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2F89EC" stop-opacity="1" />
+      <stop offset="0.44" stop-color="#1267D8" stop-opacity="1" />
+      <stop offset="1" stop-color="#004CC1" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="tier-side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C6EFFF" stop-opacity="0.66" />
+      <stop offset="0.56" stop-color="#78C2FB" stop-opacity="0.38" />
+      <stop offset="1" stop-color="#43A6F3" stop-opacity="0.19" />
+    </linearGradient>
+    <linearGradient id="tier-cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BCEBFE" stop-opacity="0.96" />
+      <stop offset="0.55" stop-color="#5AB7F1" stop-opacity="0.91" />
+      <stop offset="1" stop-color="#1576E1" stop-opacity="0.86" />
+    </linearGradient>
+    <linearGradient id="tier-edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A68D1" stop-opacity="1" />
+      <stop offset="0.52" stop-color="#9BEEFF" stop-opacity="1" />
+      <stop offset="1" stop-color="#5098EF" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="plinth-side" x1="0" y1="0" x2="1" y2="0.12">
+      <stop offset="0" stop-color="#AFD5FE" stop-opacity="0.96" />
+      <stop offset="0.56" stop-color="#62A8F2" stop-opacity="1" />
+      <stop offset="1" stop-color="#3990ED" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="plinth-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDFE" stop-opacity="1" />
+      <stop offset="0.63" stop-color="#F1F7FD" stop-opacity="1" />
+      <stop offset="1" stop-color="#DDEDFC" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="task" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F7FBFF" stop-opacity="1" />
+      <stop offset="0.55" stop-color="#EAF4FE" stop-opacity="1" />
+      <stop offset="1" stop-color="#CEE4FD" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="globe">
+      <stop offset="0" stop-color="#8DC1F2" stop-opacity="0.83" />
+      <stop offset="0.54" stop-color="#69A7F0" stop-opacity="0.81" />
+      <stop offset="1" stop-color="#C5E1FB" stop-opacity="0.38" />
+    </radialGradient>
+    <linearGradient id="globe-shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6FCFF" stop-opacity="0.9" />
+      <stop offset="1" stop-color="#97CDFA" stop-opacity="0" />
+    </linearGradient>
+    <filter id="panel-lift" x="-70%" y="-100%" width="240%" height="310%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#5495D9" flood-opacity="0.22" />
+    </filter>
+    <filter id="base-lift" x="-70%" y="-100%" width="240%" height="310%">
+      <feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#4A88D8" flood-opacity="0.3" />
+    </filter>
+    <filter id="tip-glow" x="-70%" y="-100%" width="240%" height="310%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#5DAEF1" flood-opacity="0.3" />
+    </filter>
+  </defs>
+  <g id="header-title" data-safe-area="110,48,1310,77">
+    <text x="110" y="64" font-size="34" font-family="Microsoft YaHei" font-weight="700" fill="#111214" text-anchor="start">战略规划：供应链数智化金字塔</text>
+  </g>
+  <g id="body-content" data-safe-area="76,140,1448,710">
+    <g id="background-and-subtitle">
+      <path d="M 79 393 C 190 278 325 244 468 219 C 334 261 201 323 79 494 Z" fill="url(#back-sweep)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 1517 141 V 227 C 1408 244 1300 251 1119 258 C 1287 223 1415 184 1517 141 Z" fill="url(#back-sweep)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="106" y="163" font-size="20" font-family="Microsoft YaHei" font-weight="700" fill="#4C607E" text-anchor="start">以目标为导向，构建“愿景—战略—任务—能力”的落地体系</text>
+    </g>
+    <g id="oval-foundation">
+      <path d="M 81 765 H 1519 V 782 C 1519 813 1166 838 800 838 C 434 838 81 813 81 782 Z" fill="url(#plinth-side)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <ellipse cx="800" cy="767" rx="719" ry="55" fill="url(#plinth-top)" stroke="#D8EAFF" stroke-width="1" filter="url(#base-lift)" />
+      <ellipse cx="800" cy="766" rx="675" ry="39" fill="none" stroke="#9BC8FA" stroke-width="1.25" stroke-opacity="0.62" />
+      <path d="M 84 775 C 121 800 471 823 800 823 C 1129 823 1479 800 1516 775" fill="none" stroke="url(#tier-edge)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="content-panels">
+      <g id="vision-panel">
+        <rect x="559" y="215" width="931" height="82" fill="url(#vision-panel-fill)" rx="41" stroke="#D6E8FD" stroke-width="1.3" filter="url(#panel-lift)" />
+      </g>
+      <g id="goals-panel">
+        <rect x="510" y="326" width="984" height="122" fill="url(#panel)" rx="24" stroke="#D6E8FD" stroke-width="1.3" filter="url(#panel-lift)" />
+      </g>
+      <g id="tasks-panel">
+        <rect x="544" y="468" width="953" height="118" fill="url(#panel)" rx="24" stroke="#D6E8FD" stroke-width="1.3" filter="url(#panel-lift)" />
+      </g>
+      <g id="support-panel">
+        <rect x="610" y="607" width="887" height="111" fill="url(#panel)" rx="24" stroke="#D6E8FD" stroke-width="1.3" filter="url(#panel-lift)" />
+      </g>
+    </g>
+    <g id="editable-globe">
+      <ellipse cx="1374" cy="257" rx="99" ry="37" fill="url(#globe)" />
+      <ellipse cx="1374" cy="257" rx="99" ry="37" fill="none" stroke="#C5E6FC" stroke-width="1" stroke-opacity="0.76" />
+      <ellipse cx="1374" cy="257" rx="28" ry="37" fill="none" stroke="#DBF0FF" stroke-width="0.85" stroke-opacity="0.64" />
+      <ellipse cx="1374" cy="257" rx="56" ry="37" fill="none" stroke="#DBF0FF" stroke-width="0.85" stroke-opacity="0.64" />
+      <ellipse cx="1374" cy="257" rx="82" ry="37" fill="none" stroke="#DBF0FF" stroke-width="0.85" stroke-opacity="0.64" />
+      <ellipse cx="1374" cy="257" rx="99" ry="12" fill="none" stroke="#DBF0FF" stroke-width="0.85" stroke-opacity="0.56" />
+      <ellipse cx="1374" cy="257" rx="99" ry="25" fill="none" stroke="#DBF0FF" stroke-width="0.85" stroke-opacity="0.56" />
+      <path d="M 1282 247 C 1310 223 1360 216 1413 223 C 1362 222 1323 233 1303 252 Z" fill="url(#globe-shine)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="599" y="269" font-size="33" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="start">打造全球领先的智能供应链</text>
+    </g>
+    <g id="tier-connectors">
+      <line x1="466" y1="257" x2="526" y2="257" stroke="#8CBFF6" stroke-width="1.5" />
+      <circle cx="526" cy="257" r="4.5" fill="#428BEF" />
+      <line x1="531" y1="387" x2="584" y2="387" stroke="#8CBFF6" stroke-width="1.5" />
+      <circle cx="584" cy="387" r="4.5" fill="#428BEF" />
+      <line x1="601" y1="526" x2="651" y2="526" stroke="#8CBFF6" stroke-width="1.5" />
+      <circle cx="651" cy="526" r="4.5" fill="#428BEF" />
+      <line x1="671" y1="665" x2="710" y2="665" stroke="#8CBFF6" stroke-width="1.5" />
+      <circle cx="710" cy="665" r="4.5" fill="#428BEF" />
+    </g>
+    <g id="strategy-goals">
+      <g id="goal-1" data-text-area="621.0,341,162,94">
+        <path d="M 684.45 345.3 H 705.9 V 365.775 H 684.45 Z M 705.9 351.15 H 714.675 L 720.525 357.975 V 365.775 H 705.9 M 710.775 351.15 V 357.975 H 720.525 M 694.2 365.775 A 3.9 3.9 0 1 1 686.4 365.775 A 3.9 3.9 0 1 1 694.2 365.775 M 718.575 365.775 A 3.9 3.9 0 1 1 710.775 365.775 A 3.9 3.9 0 1 1 718.575 365.775" fill="none" stroke="#1269D2" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="702.0" y="403" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">交付可靠</text>
+        <text x="702.0" y="426" font-size="16" font-family="Microsoft YaHei" font-weight="700" fill="#415873" text-anchor="middle">保障产线稳定</text>
+      </g>
+      <g id="goal-2" data-text-area="796.5,341,162,94">
+        <line x1="789.75" y1="354" x2="789.75" y2="426" stroke="#C7DEF8" stroke-width="1" />
+        <g><path d="M 864.50000 348.87500 C 864.50000 342.37500 890.50000 342.37500 890.50000 348.87500 C 890.50000 355.37500 864.50000 355.37500 864.50000 348.87500 Z M 864.50000 348.87500 L 864.50000 365.12500 C 864.50000 371.62500 890.50000 371.62500 890.50000 365.12500 L 890.50000 348.87500 M 864.50000 357.00000 C 864.50000 363.50000 890.50000 363.50000 890.50000 357.00000" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="877.5" y="403" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">成本领先</text>
+        <text x="877.5" y="426" font-size="16" font-family="Microsoft YaHei" font-weight="700" fill="#415873" text-anchor="middle">持续降本增效</text>
+      </g>
+      <g id="goal-3" data-text-area="972.0,341,162,94">
+        <line x1="965.25" y1="354" x2="965.25" y2="426" stroke="#C7DEF8" stroke-width="1" />
+        <path d="M 1036.42 348.225 L 1053 340.425 L 1069.58 348.225 V 366.75 L 1053 374.55 L 1036.42 366.75 Z M 1036.42 348.225 L 1053 356.025 L 1069.58 348.225 M 1053 356.025 V 374.55" fill="none" stroke="#1269D2" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="1053.0" y="403" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">库存高效</text>
+        <text x="1053.0" y="426" font-size="16" font-family="Microsoft YaHei" font-weight="700" fill="#415873" text-anchor="middle">周转与结构优化</text>
+      </g>
+      <g id="goal-4" data-text-area="1147.5,341,162,94">
+        <line x1="1140.75" y1="354" x2="1140.75" y2="426" stroke="#C7DEF8" stroke-width="1" />
+        <g><path d="M 1228.50000 342.37500 L 1241.50000 347.25000 L 1241.50000 355.37500 C 1241.50000 363.50000 1235.00000 370.00000 1228.50000 373.25000 C 1222.00000 370.00000 1215.50000 363.50000 1215.50000 355.37500 L 1215.50000 347.25000 Z M 1222.00000 357.00000 L 1226.87500 361.87500 L 1235.00000 352.12500" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1228.5" y="403" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">供应韧性</text>
+        <text x="1228.5" y="426" font-size="16" font-family="Microsoft YaHei" font-weight="700" fill="#415873" text-anchor="middle">风险可控可恢复</text>
+      </g>
+      <g id="goal-5" data-text-area="1323.0,341,162,94">
+        <line x1="1316.25" y1="354" x2="1316.25" y2="426" stroke="#C7DEF8" stroke-width="1" />
+        <g><path d="M 1392.62500 366.75000 C 1387.75000 353.75000 1397.50000 345.62500 1407.25000 345.62500 C 1412.12500 345.62500 1417.00000 344.00000 1420.25000 340.75000 C 1420.25000 358.62500 1412.12500 370.00000 1397.50000 368.37500 M 1391.00000 373.25000 C 1397.50000 361.87500 1405.62500 357.00000 1413.75000 350.50000" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1404.0" y="403" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">绿色低碳</text>
+        <text x="1404.0" y="426" font-size="16" font-family="Microsoft YaHei" font-weight="700" fill="#415873" text-anchor="middle">ESG持续提升</text>
+      </g>
+    </g>
+    <g id="priority-tasks">
+      <g id="task-1" data-text-area="666.0,481,132,92">
+        <path d="M 653.0 479 H 791.0 L 814.0 527 L 791.0 575 H 653.0 L 676.0 527 Z" fill="url(#task)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 713.475 489.375 H 719.325 L 725.175 507.9 H 744.675 L 748.575 494.25 H 721.275 M 725.175 507.9 L 727.125 512.775 H 742.725 M 729.075 518.625 H 730.05 M 741.75 518.625 H 742.725" fill="none" stroke="#1269D2" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="732.0" y="547" font-size="20" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">采购优化</text>
+        <text x="732.0" y="569" font-size="16" font-family="Microsoft YaHei" font-weight="700" fill="#415873" text-anchor="middle">寻源降本</text>
+      </g>
+      <g id="task-2" data-text-area="831.5,481,132,92">
+        <path d="M 818.5 479 H 956.5 L 979.5 527 L 956.5 575 H 818.5 L 841.5 527 Z" fill="url(#task)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 879.95 492.3 H 901.4 V 512.775 H 879.95 Z M 901.4 498.15 H 910.175 L 916.025 504.975 V 512.775 H 901.4 M 906.275 498.15 V 504.975 H 916.025 M 889.7 512.775 A 3.9 3.9 0 1 1 881.9 512.775 A 3.9 3.9 0 1 1 889.7 512.775 M 914.075 512.775 A 3.9 3.9 0 1 1 906.275 512.775 A 3.9 3.9 0 1 1 914.075 512.775" fill="none" stroke="#1269D2" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="897.5" y="547" font-size="20" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">交付保障</text>
+        <text x="897.5" y="569" font-size="16" font-family="Microsoft YaHei" font-weight="700" fill="#415873" text-anchor="middle">供需协同</text>
+      </g>
+      <g id="task-3" data-text-area="997.0,481,132,92">
+        <path d="M 984.0 479 H 1122.0 L 1145.0 527 L 1122.0 575 H 984.0 L 1007.0 527 Z" fill="url(#task)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <g><path d="M 1048.37500 497.50000 L 1063.00000 489.37500 L 1077.62500 497.50000 L 1063.00000 505.62500 Z M 1048.37500 504.00000 L 1063.00000 512.12500 L 1077.62500 504.00000 M 1048.37500 510.50000 L 1063.00000 518.62500 L 1077.62500 510.50000" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1063.0" y="547" font-size="20" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">库存优化</text>
+        <text x="1063.0" y="569" font-size="16" font-family="Microsoft YaHei" font-weight="700" fill="#415873" text-anchor="middle">结构改善</text>
+      </g>
+      <g id="task-4" data-text-area="1162.5,481,132,92">
+        <path d="M 1149.5 479 H 1287.5 L 1310.5 527 L 1287.5 575 H 1149.5 L 1172.5 527 Z" fill="url(#task)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <g><path d="M 1233.37500 497.50000 C 1233.37500 500.19239 1231.19239 502.37500 1228.50000 502.37500 C 1225.80761 502.37500 1223.62500 500.19239 1223.62500 497.50000 C 1223.62500 494.80761 1225.80761 492.62500 1228.50000 492.62500 C 1231.19239 492.62500 1233.37500 494.80761 1233.37500 497.50000 Z M 1217.12500 517.00000 L 1217.12500 513.75000 C 1217.12500 507.25000 1239.87500 507.25000 1239.87500 513.75000 L 1239.87500 517.00000 M 1215.50000 505.62500 C 1210.62500 504.00000 1210.62500 497.50000 1217.12500 495.87500 M 1241.50000 505.62500 C 1246.37500 504.00000 1246.37500 497.50000 1239.87500 495.87500" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1228.5" y="547" font-size="20" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">供应商生态</text>
+        <text x="1228.5" y="569" font-size="16" font-family="Microsoft YaHei" font-weight="700" fill="#415873" text-anchor="middle">分级管理</text>
+      </g>
+      <g id="task-5" data-text-area="1328.0,481,132,92">
+        <path d="M 1315.0 479 H 1453.0 L 1476.0 527 L 1453.0 575 H 1315.0 L 1338.0 527 Z" fill="url(#task)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <g><path d="M 1381.00000 491.00000 L 1407.00000 491.00000 L 1407.00000 517.00000 L 1381.00000 517.00000 Z M 1381.00000 499.12500 L 1407.00000 499.12500 M 1390.75000 499.12500 L 1390.75000 517.00000 M 1395.62500 510.50000 L 1398.87500 505.62500 L 1403.75000 510.50000" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1394.0" y="547" font-size="20" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">数智化升级</text>
+        <text x="1394.0" y="569" font-size="16" font-family="Microsoft YaHei" font-weight="700" fill="#415873" text-anchor="middle">数据驱动</text>
+      </g>
+    </g>
+    <g id="capability-support">
+      <g id="support-1" data-text-area="716,623,140,80">
+        <g><path d="M 786.00000 632.04167 L 774.04167 654.25000 L 797.95833 654.25000 Z M 789.41667 632.04167 C 789.41667 633.92864 787.88697 635.45833 786.00000 635.45833 C 784.11303 635.45833 782.58333 633.92864 782.58333 632.04167 C 782.58333 630.15469 784.11303 628.62500 786.00000 628.62500 C 787.88697 628.62500 789.41667 630.15469 789.41667 632.04167 Z M 777.45833 654.25000 C 777.45833 656.13697 775.92864 657.66667 774.04167 657.66667 C 772.15469 657.66667 770.62500 656.13697 770.62500 654.25000 C 770.62500 652.36303 772.15469 650.83333 774.04167 650.83333 C 775.92864 650.83333 777.45833 652.36303 777.45833 654.25000 Z M 801.37500 654.25000 C 801.37500 656.13697 799.84531 657.66667 797.95833 657.66667 C 796.07136 657.66667 794.54167 656.13697 794.54167 654.25000 C 794.54167 652.36303 796.07136 650.83333 797.95833 650.83333 C 799.84531 650.83333 801.37500 652.36303 801.37500 654.25000 Z" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="786" y="694" font-size="20.5" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">组织机制</text>
+      </g>
+      <g id="support-2" data-text-area="873,623,140,80">
+        <line x1="864.5" y1="628" x2="864.5" y2="699" stroke="#C5DEF9" stroke-width="1" />
+        <g><path d="M 929.33333 635.45833 C 929.33333 628.62500 956.66667 628.62500 956.66667 635.45833 C 956.66667 642.29167 929.33333 642.29167 929.33333 635.45833 Z M 929.33333 635.45833 L 929.33333 652.54167 C 929.33333 659.37500 956.66667 659.37500 956.66667 652.54167 L 956.66667 635.45833 M 929.33333 644.00000 C 929.33333 650.83333 956.66667 650.83333 956.66667 644.00000" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="943" y="694" font-size="20.5" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">数据底座</text>
+      </g>
+      <g id="support-3" data-text-area="1030,623,140,80">
+        <line x1="1021.5" y1="628" x2="1021.5" y2="699" stroke="#C5DEF9" stroke-width="1" />
+        <g><path d="M 1084.62500 630.33333 L 1115.37500 630.33333 L 1115.37500 650.83333 L 1084.62500 650.83333 Z M 1096.58333 650.83333 L 1094.87500 657.66667 M 1103.41667 650.83333 L 1105.12500 657.66667 M 1093.16667 657.66667 L 1106.83333 657.66667" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1100" y="694" font-size="20.5" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">系统平台</text>
+      </g>
+      <g id="support-4" data-text-area="1187,623,140,80">
+        <line x1="1178.5" y1="628" x2="1178.5" y2="699" stroke="#C5DEF9" stroke-width="1" />
+        <g><path d="M 1262.12500 637.16667 C 1262.12500 639.99713 1259.83046 642.29167 1257.00000 642.29167 C 1254.16954 642.29167 1251.87500 639.99713 1251.87500 637.16667 C 1251.87500 634.33621 1254.16954 632.04167 1257.00000 632.04167 C 1259.83046 632.04167 1262.12500 634.33621 1262.12500 637.16667 Z M 1245.04167 657.66667 L 1245.04167 654.25000 C 1245.04167 647.41667 1268.95833 647.41667 1268.95833 654.25000 L 1268.95833 657.66667 M 1243.33333 645.70833 C 1238.20833 644.00000 1238.20833 637.16667 1245.04167 635.45833 M 1270.66667 645.70833 C 1275.79167 644.00000 1275.79167 637.16667 1268.95833 635.45833" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1257" y="694" font-size="20.5" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">人才能力</text>
+      </g>
+      <g id="support-5" data-text-area="1344,623,140,80">
+        <line x1="1335.5" y1="628" x2="1335.5" y2="699" stroke="#C5DEF9" stroke-width="1" />
+        <g><path d="M 1398.62500 638.87500 L 1407.16667 638.87500 L 1407.16667 649.12500 L 1398.62500 649.12500 Z M 1420.83333 638.87500 L 1429.37500 638.87500 L 1429.37500 649.12500 L 1420.83333 649.12500 Z M 1407.16667 644.00000 L 1419.12500 644.00000 M 1414.00000 638.87500 L 1419.12500 644.00000 L 1414.00000 649.12500" fill="none" stroke="#1269D2" stroke-width="2.70000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="1414" y="694" font-size="20.5" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">流程标准</text>
+      </g>
+    </g>
+    <g id="pyramid">
+      <path d="M 381 187 Q 387 177 394 187 L 503 316 Q 506 323 495 325 C 446 336 326 336 277 325 Q 266 323 272 315 Z" fill="url(#tier-bright)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" filter="url(#tip-glow)" />
+      <path d="M 381 187 L 328 319 L 275 322 Z" fill="url(#tier-side)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 394 187 L 446 320 L 501 322 Z" fill="url(#tier-side)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 275 322 C 323 335 448 335 501 322" fill="none" stroke="url(#tier-edge)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="pyramid-tier-2">
+        <path d="M 282 341 H 492 L 563 444 C 563 450.6 553 455 387 455 C 221 455 211 450.6 211 444 Z" fill="url(#tier-bright)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" filter="url(#tip-glow)" />
+        <path d="M 282 341 H 310 L 249 447 L 211 444 Z" fill="url(#tier-side)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 464 341 H 492 L 563 444 L 525 447 Z" fill="url(#tier-side)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <ellipse cx="387" cy="342" rx="105.0" ry="7" fill="url(#tier-cap)" stroke="#A7DEFE" stroke-width="1" stroke-opacity="0.7" />
+        <path d="M 211 444 C 243 450.6 245 455 387 455 C 530 455 531 450.6 563 444" fill="none" stroke="url(#tier-edge)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="pyramid-tier-3">
+        <path d="M 218 464 H 556 L 630 568 C 630 577.0 553 583 387 583 C 221 583 145 577.0 145 568 Z" fill="url(#tier-bright)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" filter="url(#tip-glow)" />
+        <path d="M 218 464 H 246 L 183 571 L 145 568 Z" fill="url(#tier-side)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 528 464 H 556 L 630 568 L 592 571 Z" fill="url(#tier-side)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <ellipse cx="387" cy="465" rx="169.0" ry="7" fill="url(#tier-cap)" stroke="#A7DEFE" stroke-width="1" stroke-opacity="0.7" />
+        <path d="M 145 568 C 177 577.0 245 583 387 583 C 530 583 598 577.0 630 568" fill="none" stroke="url(#tier-edge)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="pyramid-tier-4">
+        <path d="M 154 590 H 620 L 702 714 C 702 724.8 553 732 387 732 C 221 732 82 724.8 82 714 Z" fill="url(#tier-dark)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" filter="url(#tip-glow)" />
+        <path d="M 154 590 H 182 L 120 717 L 82 714 Z" fill="url(#tier-side)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 592 590 H 620 L 702 714 L 664 717 Z" fill="url(#tier-side)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <ellipse cx="387" cy="591" rx="233.0" ry="12" fill="url(#tier-cap)" stroke="#A7DEFE" stroke-width="1" stroke-opacity="0.7" />
+        <path d="M 82 714 C 114 724.8 245 732 387 732 C 530 732 670 724.8 702 714" fill="none" stroke="url(#tier-edge)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="pyramid-flag">
+        <path d="M 374.1 273.35 V 235.725 M 375.175 238.95 C 385.925 230.35 393.45 248.625 405.275 237.875 L 399.9 248.625 L 405.275 258.3 C 394.525 262.6 384.85 251.85 375.175 258.3" fill="none" stroke="#E2F4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="387" y="300" font-size="28" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">愿景</text>
+      </g>
+      <g id="pyramid-target">
+        <g><path d="M 401.33333 371.00000 C 401.33333 378.91608 394.91608 385.33333 387.00000 385.33333 C 379.08392 385.33333 372.66667 378.91608 372.66667 371.00000 C 372.66667 363.08392 379.08392 356.66667 387.00000 356.66667 M 395.95833 371.00000 C 395.95833 375.94755 391.94755 379.95833 387.00000 379.95833 C 382.05245 379.95833 378.04167 375.94755 378.04167 371.00000 C 378.04167 366.05245 382.05245 362.04167 387.00000 362.04167 M 387.00000 371.00000 L 401.33333 356.66667 M 394.16667 356.66667 L 401.33333 356.66667 L 401.33333 363.83333" fill="none" stroke="#E2F4FF" stroke-width="3.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="387" y="426" font-size="28" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">战略目标</text>
+      </g>
+      <g id="pyramid-layers">
+        <g><path d="M 370.87500 490.83333 L 387.00000 481.87500 L 403.12500 490.83333 L 387.00000 499.79167 Z M 370.87500 498.00000 L 387.00000 506.95833 L 403.12500 498.00000 M 370.87500 505.16667 L 387.00000 514.12500 L 403.12500 505.16667" fill="none" stroke="#E2F4FF" stroke-width="3.00000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <text x="387" y="547" font-size="28" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">重点任务</text>
+      </g>
+      <g id="pyramid-box">
+        <path d="M 368.725 620.325 L 387 611.725 L 405.275 620.325 V 640.75 L 387 649.35 L 368.725 640.75 Z M 368.725 620.325 L 387 628.925 L 405.275 620.325 M 387 628.925 V 649.35" fill="none" stroke="#E2F4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="387" y="690" font-size="28" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">能力支撑</text>
+      </g>
+    </g>
+  </g>
+</g>
+

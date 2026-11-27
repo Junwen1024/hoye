@@ -1,0 +1,62 @@
+<g id="generated-content" data-template="body">
+  <!-- Adapted from PPT Master templates/charts/waterfall_chart.svg (MIT). See PPT-MASTER-LICENSE.txt. -->
+  <g id="header-title">
+    <text x="110" y="64" font-size="34" fill="#111214" font-weight="700" text-anchor="start">利润变动瀑布图</text>
+  </g>
+  <g id="body-content">
+    <defs>
+      <linearGradient id="main-tone" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" />
+        <stop offset="1" stop-color="#F1F7FE" />
+      </linearGradient>
+    </defs>
+    <rect x="108" y="146" width="1384" height="654" fill="url(#main-tone)" rx="22" stroke="#DCE8F5" />
+    <text x="150" y="211" font-size="38" fill="#102846" font-weight="700" text-anchor="start">从基期到本期，利润净增 50 万元</text>
+    <text x="151" y="251" font-size="21" fill="#506B8B" font-weight="400" text-anchor="start">按业务贡献逐项拆解，区分增益、减项与汇总</text>
+    <circle cx="1010" cy="238" r="6" fill="#146BDC" />
+    <text x="1025" y="245" font-size="20" fill="#506B8B" font-weight="400" text-anchor="start">汇总</text>
+    <circle cx="1118" cy="238" r="6" fill="#0B968A" />
+    <text x="1133" y="245" font-size="20" fill="#506B8B" font-weight="400" text-anchor="start">增益</text>
+    <circle cx="1226" cy="238" r="6" fill="#BF651B" />
+    <text x="1241" y="245" font-size="20" fill="#506B8B" font-weight="400" text-anchor="start">减项</text>
+    <line x1="215" y1="669.0" x2="1422" y2="669.0" stroke="#D6E4F3" stroke-width="1" />
+    <text x="195" y="676.0" font-size="18" fill="#506B8B" font-weight="400" text-anchor="end">0</text>
+    <line x1="215" y1="610.0" x2="1422" y2="610.0" stroke="#D6E4F3" stroke-width="1" />
+    <text x="195" y="617.0" font-size="18" fill="#506B8B" font-weight="400" text-anchor="end">50</text>
+    <line x1="215" y1="551.0" x2="1422" y2="551.0" stroke="#D6E4F3" stroke-width="1" />
+    <text x="195" y="558.0" font-size="18" fill="#506B8B" font-weight="400" text-anchor="end">100</text>
+    <line x1="215" y1="492.0" x2="1422" y2="492.0" stroke="#D6E4F3" stroke-width="1" />
+    <text x="195" y="499.0" font-size="18" fill="#506B8B" font-weight="400" text-anchor="end">150</text>
+    <line x1="215" y1="433.0" x2="1422" y2="433.0" stroke="#D6E4F3" stroke-width="1" />
+    <text x="195" y="440.0" font-size="18" fill="#506B8B" font-weight="400" text-anchor="end">200</text>
+    <line x1="215" y1="374.0" x2="1422" y2="374.0" stroke="#D6E4F3" stroke-width="1" />
+    <text x="195" y="381.0" font-size="18" fill="#506B8B" font-weight="400" text-anchor="end">250</text>
+    <line x1="215" y1="315.0" x2="1422" y2="315.0" stroke="#D6E4F3" stroke-width="1" />
+    <text x="195" y="322.0" font-size="18" fill="#506B8B" font-weight="400" text-anchor="end">300</text>
+    <text x="149" y="293" font-size="18" fill="#506B8B" font-weight="400" text-anchor="start">万元</text>
+    <line x1="391" y1="456.6" x2="449" y2="456.6" stroke="#89A2BC" stroke-width="2" stroke-dasharray="5 5" />
+    <rect x="253" y="456.6" width="138" height="212.4" fill="#146BDC" rx="5" />
+    <text x="322" y="501.6" font-size="35" fill="#FFFFFF" font-weight="700" text-anchor="middle">180</text>
+    <text x="322" y="713" font-size="21" fill="#193556" font-weight="600" text-anchor="middle">基期利润</text>
+    <line x1="587" y1="388.16" x2="645" y2="388.16" stroke="#89A2BC" stroke-width="2" stroke-dasharray="5 5" />
+    <rect x="449" y="388.16" width="138" height="68.44" fill="#0B968A" rx="5" />
+    <text x="518" y="375.16" font-size="24" fill="#0B968A" font-weight="700" text-anchor="middle">+58</text>
+    <text x="518" y="713" font-size="21" fill="#193556" font-weight="600" text-anchor="middle">销量增长</text>
+    <line x1="783" y1="348.04" x2="841" y2="348.04" stroke="#89A2BC" stroke-width="2" stroke-dasharray="5 5" />
+    <rect x="645" y="348.04" width="138" height="40.12" fill="#0B968A" rx="5" />
+    <text x="714" y="335.04" font-size="24" fill="#0B968A" font-weight="700" text-anchor="middle">+34</text>
+    <text x="714" y="713" font-size="21" fill="#193556" font-weight="600" text-anchor="middle">结构优化</text>
+    <line x1="979" y1="381.08" x2="1037" y2="381.08" stroke="#89A2BC" stroke-width="2" stroke-dasharray="5 5" />
+    <rect x="841" y="348.04" width="138" height="33.04" fill="#BF651B" rx="5" />
+    <text x="910" y="335.04" font-size="24" fill="#BF651B" font-weight="700" text-anchor="middle">−28</text>
+    <text x="910" y="713" font-size="21" fill="#193556" font-weight="600" text-anchor="middle">原料上涨</text>
+    <line x1="1175" y1="397.6" x2="1233" y2="397.6" stroke="#89A2BC" stroke-width="2" stroke-dasharray="5 5" />
+    <rect x="1037" y="381.08" width="138" height="16.52" fill="#BF651B" rx="5" />
+    <text x="1106" y="368.08" font-size="24" fill="#BF651B" font-weight="700" text-anchor="middle">−14</text>
+    <text x="1106" y="713" font-size="21" fill="#193556" font-weight="600" text-anchor="middle">费用增加</text>
+    <rect x="1233" y="397.6" width="138" height="271.4" fill="#146BDC" rx="5" />
+    <text x="1302" y="442.6" font-size="35" fill="#FFFFFF" font-weight="700" text-anchor="middle">230</text>
+    <text x="1302" y="713" font-size="21" fill="#193556" font-weight="600" text-anchor="middle">本期利润</text>
+    <text x="151" y="773" font-size="18" fill="#506B8B" font-weight="400" text-anchor="start">口径示例：180 + 58 + 34 − 28 − 14 = 230 万元</text>
+  </g>
+</g>

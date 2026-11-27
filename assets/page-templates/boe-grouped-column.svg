@@ -1,0 +1,13 @@
+<g id="generated-content" data-template="body">
+  <!-- Adapted from PPT Master templates/charts/grouped_bar_chart.svg (MIT). See PPT-MASTER-LICENSE.txt. -->
+  <g id="header-title">
+    <text x="110" y="64" font-size="34" fill="#111214" font-weight="700" text-anchor="start">分组柱状图</text>
+  </g>
+  <g id="body-content">
+    <text x="110" y="176" font-size="26" fill="#003E8A" font-weight="700" text-anchor="start">按季度对比不同业务单元的指标（示例）</text>
+    <rect x="110" y="209" width="1380" height="589" fill="#FFFFFF" rx="12" stroke="#D8E6F5" />
+    <g data-pptx-replace-with="chart">
+      <metadata type="application/json">{"type": "column", "name": "季度收入（百万元）", "x": 140, "y": 231, "width": 1320, "height": 527, "categories": ["第一季度", "第二季度", "第三季度", "第四季度"], "series": [{"name": "业务单元 A", "values": [120, 145, 168, 185]}, {"name": "业务单元 B", "values": [85, 98, 112, 125]}, {"name": "业务单元 C", "values": [65, 78, 92, 108]}], "colors": ["#015BBB", "#147765", "#D48B23"]}</metadata>
+    </g>
+  </g>
+</g>

@@ -1,0 +1,73 @@
+<g id="generated-content" data-template="body">
+  <!-- Adapted from PPT Master templates/layouts/presentation_core/templates/13_kpi_dashboard.svg (MIT). See PPT-MASTER-LICENSE.txt. -->
+  <g id="header-title">
+    <text x="110" y="64" font-size="34" fill="#111214" font-weight="700" text-anchor="start">深色 KPI 经营看板</text>
+  </g>
+  <g id="body-content">
+    <defs>
+      <linearGradient id="main-tone" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#081B36" />
+        <stop offset="1" stop-color="#143962" />
+      </linearGradient>
+      <linearGradient id="kpi-0" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#163A61" />
+        <stop offset="1" stop-color="#0F2B4B" />
+      </linearGradient>
+      <linearGradient id="kpi-1" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#163A61" />
+        <stop offset="1" stop-color="#0F2B4B" />
+      </linearGradient>
+      <linearGradient id="kpi-2" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#163A61" />
+        <stop offset="1" stop-color="#0F2B4B" />
+      </linearGradient>
+      <linearGradient id="kpi-3" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#163A61" />
+        <stop offset="1" stop-color="#0F2B4B" />
+      </linearGradient>
+    </defs>
+    <rect x="108" y="146" width="1384" height="654" fill="url(#main-tone)" rx="22" />
+    <text x="150" y="211" font-size="38" fill="#FFFFFF" font-weight="700" text-anchor="start">经营表现一览</text>
+    <text x="151" y="251" font-size="21" fill="#A7C8E6" font-weight="400" text-anchor="start">四项核心指标 · 近七期走势 · 示例数据</text>
+    <rect x="152" y="293" width="636" height="199" fill="url(#kpi-0)" rx="16" stroke="#315B83" />
+    <text x="186" y="340" font-size="24" fill="#A7C8E6" font-weight="600" text-anchor="start">准时交付率</text>
+    <text x="186" y="404" font-size="48" fill="#FFFFFF" font-weight="700" text-anchor="start">97.6%</text>
+    <text x="187" y="450" font-size="20" fill="#3DD9EF" font-weight="600" text-anchor="start">目标 ≥ 98.0%</text>
+    <line x1="467" y1="366" x2="744" y2="366" stroke="#365A80" stroke-width="1" />
+    <line x1="467" y1="399" x2="744" y2="399" stroke="#365A80" stroke-width="1" />
+    <line x1="467" y1="433" x2="744" y2="433" stroke="#365A80" stroke-width="1" />
+    <polygon points="467.00,434.00 467.00,433.00 513.00,414.39 559.00,421.83 605.00,393.92 651.00,386.47 697.00,375.31 743.00,366.00 743.00,434.00" fill="#3DD9EF" fill-opacity="0.13" />
+    <polyline points="467.00,433.00 513.00,414.39 559.00,421.83 605.00,393.92 651.00,386.47 697.00,375.31 743.00,366.00" fill="none" stroke="#3DD9EF" stroke-width="3" stroke-linejoin="round" />
+    <circle cx="743" cy="366.0" r="6" fill="#3DD9EF" />
+    <rect x="812" y="293" width="636" height="199" fill="url(#kpi-1)" rx="16" stroke="#315B83" />
+    <text x="846" y="340" font-size="24" fill="#A7C8E6" font-weight="600" text-anchor="start">订单处理时长</text>
+    <text x="846" y="404" font-size="48" fill="#FFFFFF" font-weight="700" text-anchor="start">1.8 天</text>
+    <text x="847" y="450" font-size="20" fill="#78E5B6" font-weight="600" text-anchor="start">目标 ≤ 2.0 天</text>
+    <line x1="1127" y1="366" x2="1404" y2="366" stroke="#365A80" stroke-width="1" />
+    <line x1="1127" y1="399" x2="1404" y2="399" stroke="#365A80" stroke-width="1" />
+    <line x1="1127" y1="433" x2="1404" y2="433" stroke="#365A80" stroke-width="1" />
+    <polygon points="1127.00,434.00 1127.00,366.00 1173.00,386.10 1219.00,372.70 1265.00,392.80 1311.00,412.90 1357.00,419.60 1403.00,433.00 1403.00,434.00" fill="#78E5B6" fill-opacity="0.13" />
+    <polyline points="1127.00,366.00 1173.00,386.10 1219.00,372.70 1265.00,392.80 1311.00,412.90 1357.00,419.60 1403.00,433.00" fill="none" stroke="#78E5B6" stroke-width="3" stroke-linejoin="round" />
+    <circle cx="1403" cy="433.0" r="6" fill="#78E5B6" />
+    <rect x="152" y="517" width="636" height="199" fill="url(#kpi-2)" rx="16" stroke="#315B83" />
+    <text x="186" y="564" font-size="24" fill="#A7C8E6" font-weight="600" text-anchor="start">库存周转天数</text>
+    <text x="186" y="628" font-size="48" fill="#FFFFFF" font-weight="700" text-anchor="start">26 天</text>
+    <text x="187" y="674" font-size="20" fill="#C0ABFF" font-weight="600" text-anchor="start">目标 ≤ 25 天</text>
+    <line x1="467" y1="590" x2="744" y2="590" stroke="#365A80" stroke-width="1" />
+    <line x1="467" y1="623" x2="744" y2="623" stroke="#365A80" stroke-width="1" />
+    <line x1="467" y1="657" x2="744" y2="657" stroke="#365A80" stroke-width="1" />
+    <polygon points="467.00,658.00 467.00,590.00 513.00,601.17 559.00,595.58 605.00,634.67 651.00,645.83 697.00,640.25 743.00,657.00 743.00,658.00" fill="#C0ABFF" fill-opacity="0.13" />
+    <polyline points="467.00,590.00 513.00,601.17 559.00,595.58 605.00,634.67 651.00,645.83 697.00,640.25 743.00,657.00" fill="none" stroke="#C0ABFF" stroke-width="3" stroke-linejoin="round" />
+    <circle cx="743" cy="657.0" r="6" fill="#C0ABFF" />
+    <rect x="812" y="517" width="636" height="199" fill="url(#kpi-3)" rx="16" stroke="#315B83" />
+    <text x="846" y="564" font-size="24" fill="#A7C8E6" font-weight="600" text-anchor="start">异常闭环率</text>
+    <text x="846" y="628" font-size="48" fill="#FFFFFF" font-weight="700" text-anchor="start">98.2%</text>
+    <text x="847" y="674" font-size="20" fill="#80C7FF" font-weight="600" text-anchor="start">目标 ≥ 98.0%</text>
+    <line x1="1127" y1="590" x2="1404" y2="590" stroke="#365A80" stroke-width="1" />
+    <line x1="1127" y1="623" x2="1404" y2="623" stroke="#365A80" stroke-width="1" />
+    <line x1="1127" y1="657" x2="1404" y2="657" stroke="#365A80" stroke-width="1" />
+    <polygon points="1127.00,658.00 1127.00,647.95 1173.00,657.00 1219.00,629.84 1265.00,617.16 1311.00,609.92 1357.00,595.43 1403.00,590.00 1403.00,658.00" fill="#80C7FF" fill-opacity="0.13" />
+    <polyline points="1127.00,647.95 1173.00,657.00 1219.00,629.84 1265.00,617.16 1311.00,609.92 1357.00,595.43 1403.00,590.00" fill="none" stroke="#80C7FF" stroke-width="3" stroke-linejoin="round" />
+    <circle cx="1403" cy="590.0" r="6" fill="#80C7FF" />
+  </g>
+</g>

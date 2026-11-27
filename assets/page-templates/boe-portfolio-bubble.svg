@@ -1,0 +1,70 @@
+<g id="generated-content" data-template="body">
+  <!-- Adapted from PPT Master templates/charts/bubble_chart.svg (MIT). See PPT-MASTER-LICENSE.txt. -->
+  <g id="header-title">
+    <text x="110" y="64" font-size="34" fill="#111214" font-weight="700" text-anchor="start">项目组合气泡矩阵</text>
+  </g>
+  <g id="body-content">
+    <defs>
+      <linearGradient id="main-tone" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" />
+        <stop offset="1" stop-color="#F1F7FE" />
+      </linearGradient>
+    </defs>
+    <rect x="108" y="146" width="1384" height="654" fill="url(#main-tone)" rx="22" stroke="#DCE8F5" />
+    <text x="150" y="211" font-size="38" fill="#102846" font-weight="700" text-anchor="start">项目组合：优先推进高价值、易落地的事项</text>
+    <text x="151" y="251" font-size="21" fill="#506B8B" font-weight="400" text-anchor="start">横轴是落地可行性，纵轴是业务价值，气泡面积代表资源需求</text>
+    <rect x="244.0" y="321.0" width="422.0" height="181.0" fill="#EDF4FF" rx="0" />
+    <text x="261.0" y="352.0" font-size="18" fill="#506B8B" font-weight="700" text-anchor="start">需论证</text>
+    <rect x="666.0" y="321.0" width="422.0" height="181.0" fill="#E4F8F4" rx="0" />
+    <text x="683.0" y="352.0" font-size="18" fill="#506B8B" font-weight="700" text-anchor="start">优先推进</text>
+    <rect x="244.0" y="502.0" width="422.0" height="181.0" fill="#F6F8FD" rx="0" />
+    <text x="261.0" y="533.0" font-size="18" fill="#506B8B" font-weight="700" text-anchor="start">暂缓</text>
+    <rect x="666.0" y="502.0" width="422.0" height="181.0" fill="#ECF5FC" rx="0" />
+    <text x="683.0" y="533.0" font-size="18" fill="#506B8B" font-weight="700" text-anchor="start">快速改善</text>
+    <line x1="244.0" y1="321" x2="244.0" y2="683" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="244" y1="321.0" x2="1088" y2="321.0" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="412.8" y1="321" x2="412.8" y2="683" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="244" y1="393.4" x2="1088" y2="393.4" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="581.6" y1="321" x2="581.6" y2="683" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="244" y1="465.8" x2="1088" y2="465.8" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="750.4" y1="321" x2="750.4" y2="683" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="244" y1="538.2" x2="1088" y2="538.2" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="919.2" y1="321" x2="919.2" y2="683" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="244" y1="610.6" x2="1088" y2="610.6" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="1088.0" y1="321" x2="1088.0" y2="683" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="244" y1="683.0" x2="1088" y2="683.0" stroke="#D7E4F1" stroke-width="1" />
+    <line x1="666.0" y1="321" x2="666.0" y2="683" stroke="#879FBA" stroke-width="2" stroke-dasharray="7 7" />
+    <line x1="244" y1="502.0" x2="1088" y2="502.0" stroke="#879FBA" stroke-width="2" stroke-dasharray="7 7" />
+    <text x="169" y="307" font-size="20" fill="#506B8B" font-weight="700" text-anchor="start">价值</text>
+    <text x="1009" y="742" font-size="20" fill="#506B8B" font-weight="700" text-anchor="start">可行性</text>
+    <text x="244.0" y="713" font-size="16" fill="#506B8B" font-weight="400" text-anchor="middle">0</text>
+    <text x="228" y="689.0" font-size="16" fill="#506B8B" font-weight="400" text-anchor="end">0</text>
+    <text x="412.8" y="713" font-size="16" fill="#506B8B" font-weight="400" text-anchor="middle">2</text>
+    <text x="228" y="616.6" font-size="16" fill="#506B8B" font-weight="400" text-anchor="end">2</text>
+    <text x="581.6" y="713" font-size="16" fill="#506B8B" font-weight="400" text-anchor="middle">4</text>
+    <text x="228" y="544.2" font-size="16" fill="#506B8B" font-weight="400" text-anchor="end">4</text>
+    <text x="750.4" y="713" font-size="16" fill="#506B8B" font-weight="400" text-anchor="middle">6</text>
+    <text x="228" y="471.8" font-size="16" fill="#506B8B" font-weight="400" text-anchor="end">6</text>
+    <text x="919.2" y="713" font-size="16" fill="#506B8B" font-weight="400" text-anchor="middle">8</text>
+    <text x="228" y="399.4" font-size="16" fill="#506B8B" font-weight="400" text-anchor="end">8</text>
+    <text x="1088.0" y="713" font-size="16" fill="#506B8B" font-weight="400" text-anchor="middle">10</text>
+    <text x="228" y="327.0" font-size="16" fill="#506B8B" font-weight="400" text-anchor="end">10</text>
+    <circle cx="868.56" cy="378.92" r="35.334" fill="#0B968A" fill-opacity="0.76" stroke="#FFFFFF" stroke-width="2" />
+    <text x="825.226" y="383.92" font-size="19" fill="#193556" font-weight="600" text-anchor="end">流程自动化</text>
+    <circle cx="602.7" cy="400.64" r="42.056" fill="#146BDC" fill-opacity="0.76" stroke="#FFFFFF" stroke-width="2" />
+    <text x="552.644" y="405.64" font-size="19" fill="#193556" font-weight="600" text-anchor="end">数据治理</text>
+    <circle cx="969.84" cy="449.51" r="29.738" fill="#0B968A" fill-opacity="0.76" stroke="#FFFFFF" stroke-width="2" />
+    <text x="932.102" y="454.51" font-size="19" fill="#193556" font-weight="600" text-anchor="end">交付监控</text>
+    <circle cx="902.32" cy="558.11" r="21.637" fill="#146BDC" fill-opacity="0.76" stroke="#FFFFFF" stroke-width="2" />
+    <text x="872.683" y="563.11" font-size="19" fill="#193556" font-weight="600" text-anchor="end">报告合并</text>
+    <circle cx="480.32" cy="588.88" r="26.005" fill="#707FB9" fill-opacity="0.76" stroke="#FFFFFF" stroke-width="2" />
+    <text x="446.315" y="593.88" font-size="19" fill="#193556" font-weight="600" text-anchor="end">历史归档</text>
+    <rect x="1134" y="322" width="285" height="359" fill="#102E52" rx="16" />
+    <text x="1164" y="380" font-size="27" fill="#3DD9EF" font-weight="700" text-anchor="start">优先推进</text>
+    <text x="1164" y="433" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="start">流程自动化</text>
+    <text x="1164" y="481" font-size="26" fill="#FFFFFF" font-weight="700" text-anchor="start">交付监控</text>
+    <line x1="1164" y1="526" x2="1388" y2="526" stroke="#577698" stroke-width="1" />
+    <text x="1164" y="573" font-size="23" fill="#A7C8E6" font-weight="400" text-anchor="start">同一口径评分</text>
+    <text x="1164" y="617" font-size="20" fill="#A7C8E6" font-weight="400" text-anchor="start">横纵轴均为 0–10 分</text>
+  </g>
+</g>

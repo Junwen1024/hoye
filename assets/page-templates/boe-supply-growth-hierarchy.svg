@@ -1,0 +1,357 @@
+<g xmlns="http://www.w3.org/2000/svg" id="generated-content" data-template="body">
+  <defs>
+    <linearGradient id="foundation-ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E4F0FE" stop-opacity="1" />
+      <stop offset="0.56" stop-color="#82B5F8" stop-opacity="1" />
+      <stop offset="1" stop-color="#1469DF" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="tier-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#82B8F5" stop-opacity="0.78" />
+      <stop offset="0.55" stop-color="#D7EBFC" stop-opacity="0.86" />
+      <stop offset="1" stop-color="#F5FAFF" stop-opacity="0.89" />
+    </linearGradient>
+    <linearGradient id="tier-face" x1="0" y1="0" x2="1" y2="0.27">
+      <stop offset="0" stop-color="#7BB8F9" stop-opacity="0.89" />
+      <stop offset="0.47" stop-color="#BCDEF9" stop-opacity="0.89" />
+      <stop offset="1" stop-color="#8DB7F4" stop-opacity="0.91" />
+    </linearGradient>
+    <linearGradient id="tier-face-deep" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#4C90F0" stop-opacity="1" />
+      <stop offset="0.55" stop-color="#A7C7FA" stop-opacity="0.98" />
+      <stop offset="1" stop-color="#4F90EF" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="card-heading" x1="0" y1="0" x2="1" y2="0.16">
+      <stop offset="0" stop-color="#0382E6" stop-opacity="1" />
+      <stop offset="1" stop-color="#004DC2" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="card-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8FBFF" stop-opacity="1" />
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="white-pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="1" stop-color="#EFF7FE" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="label-blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0063D1" stop-opacity="1" />
+      <stop offset="1" stop-color="#0048B2" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="node-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0985EF" stop-opacity="1" />
+      <stop offset="0.7" stop-color="#0067D6" stop-opacity="1" />
+      <stop offset="1" stop-color="#0050C3" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="growth-arrow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3C9BEF" stop-opacity="0.78" />
+      <stop offset="0.6" stop-color="#93CAF9" stop-opacity="0.54" />
+      <stop offset="1" stop-color="#C9E5FC" stop-opacity="0.19" />
+    </linearGradient>
+    <linearGradient id="arc-arrow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8DB6F8" stop-opacity="0.74" />
+      <stop offset="0.57" stop-color="#A6C9FA" stop-opacity="0.48" />
+      <stop offset="1" stop-color="#DBEDFD" stop-opacity="0.12" />
+    </linearGradient>
+    <linearGradient id="hex-face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0F7FE" stop-opacity="0.94" />
+      <stop offset="1" stop-color="#D5E9FB" stop-opacity="0.75" />
+    </linearGradient>
+    <radialGradient id="shadow-floor">
+      <stop offset="0" stop-color="#1C72D1" stop-opacity="0.53" />
+      <stop offset="0.59" stop-color="#4F95E9" stop-opacity="0.34" />
+      <stop offset="1" stop-color="#62A8F0" stop-opacity="0" />
+    </radialGradient>
+    <filter id="node-lift" x="-70%" y="-100%" width="240%" height="310%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#1F75D7" flood-opacity="0.35" />
+    </filter>
+    <filter id="card-lift" x="-70%" y="-100%" width="240%" height="310%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#4389DE" flood-opacity="0.24" />
+    </filter>
+  </defs>
+  <g id="header-title" data-safe-area="110,48,1310,77">
+    <text x="110" y="64" font-size="34" font-family="Microsoft YaHei" font-weight="700" fill="#111214" text-anchor="start">供应链运营与增长层级分析</text>
+  </g>
+  <g id="body-content" data-safe-area="76,140,1448,710">
+    <g id="growth-motifs">
+      <path d="M 83 720 C 79 550 100 346 155 249 L 174 255 L 194 189 L 126 222 L 144 228 C 100 321 80 496 83 720 Z" fill="url(#arc-arrow)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 1517 720 C 1521 550 1500 346 1445 249 L 1426 255 L 1406 189 L 1474 222 L 1456 228 C 1500 321 1520 496 1517 720 Z" fill="url(#arc-arrow)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 446 739 Q 414 726 401 703 L 389 710 L 389 677 L 422 686 L 411 694 Q 421 719 446 739 Z" fill="url(#arc-arrow)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 1154 739 Q 1186 726 1199 703 L 1211 710 L 1211 677 L 1178 686 L 1189 694 Q 1179 719 1154 739 Z" fill="url(#arc-arrow)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 800 141 L 930 248 H 886 V 293 H 714 V 248 H 670 Z" fill="url(#growth-arrow)" stroke="#51A8F8" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 622 203 l 9.600000000000001 10.4 h -5.6000000000000005 v 22.400000000000002 h -8.0 v -22.400000000000002 h -5.6000000000000005 Z" fill="url(#growth-arrow)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 978 156 l 12 13 h -7 v 28 h -10 v -28 h -7 Z" fill="url(#growth-arrow)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="loop-base">
+      <ellipse cx="800" cy="795" rx="722" ry="48" fill="url(#foundation-ring)" />
+      <ellipse cx="800" cy="793" rx="674" ry="39" fill="none" stroke="#5396EA" stroke-width="0.9" />
+      <ellipse cx="800" cy="789" rx="454" ry="30" fill="#FFFFFF" />
+    </g>
+    <g id="business-platform">
+      <path d="M 572 282 H 1028 V 375 C 1028 385 1010 391 800 391 C 590 391 572 385 572 375 Z" fill="url(#tier-wall)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <ellipse cx="800" cy="282" rx="228" ry="29" fill="url(#tier-face)" stroke="#F2FAFF" stroke-width="1.25" />
+    </g>
+    <g id="capability-platform">
+      <path d="M 482 429 H 1118 V 512 C 1118 522 1010 528 800 528 C 590 528 482 522 482 512 Z" fill="url(#tier-wall)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <ellipse cx="800" cy="429" rx="318" ry="29" fill="url(#tier-face-deep)" stroke="#F2FAFF" stroke-width="1.25" />
+    </g>
+    <g id="coordination-platform">
+      <path d="M 393 571 H 1207 V 654 C 1207 664 1010 670 800 670 C 590 670 393 664 393 654 Z" fill="url(#tier-wall)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <ellipse cx="800" cy="571" rx="407" ry="33" fill="url(#tier-face)" stroke="#F2FAFF" stroke-width="1.25" />
+    </g>
+    <g id="digital-platform">
+      <path d="M 455 738 H 1145 V 803 C 1145 813 1010 819 800 819 C 590 819 455 813 455 803 Z" fill="url(#tier-wall)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <ellipse cx="800" cy="738" rx="345" ry="34" fill="url(#tier-face-deep)" stroke="#F2FAFF" stroke-width="1.25" />
+    </g>
+    <g id="tier-captions">
+      <text x="800" y="335" font-size="23" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">支撑 BOE 业务高质量增长</text>
+      <text x="800" y="481" font-size="22" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">构建敏捷、高效、协同的供应链运营体系</text>
+      <text x="800" y="630" font-size="23" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">数据与数字化能力底座</text>
+      <text x="800" y="811" font-size="25" font-family="Microsoft YaHei" font-weight="700" fill="#003E8A" text-anchor="middle">驱动供应链持续优化与价值增长</text>
+    </g>
+    <g id="business-icons">
+      <g id="chip">
+        <path d="M 687 190 L 728 227 L 687 264 L 646 227 Z" fill="url(#node-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" filter="url(#node-lift)" />
+        <g><path d="M 677.50000 217.50000 L 696.50000 217.50000 L 696.50000 236.50000 L 677.50000 236.50000 Z M 682.25000 222.25000 L 691.75000 222.25000 L 691.75000 231.75000 L 682.25000 231.75000 Z M 682.25000 212.75000 L 682.25000 217.50000 M 687.00000 212.75000 L 687.00000 217.50000 M 691.75000 212.75000 L 691.75000 217.50000 M 682.25000 236.50000 L 682.25000 241.25000 M 687.00000 236.50000 L 687.00000 241.25000 M 691.75000 236.50000 L 691.75000 241.25000 M 672.75000 222.25000 L 677.50000 222.25000 M 672.75000 227.00000 L 677.50000 227.00000 M 672.75000 231.75000 L 677.50000 231.75000 M 696.50000 222.25000 L 701.25000 222.25000 M 696.50000 227.00000 L 701.25000 227.00000 M 696.50000 231.75000 L 701.25000 231.75000" fill="none" stroke="#FFFFFF" stroke-width="2.40000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <rect x="640" y="269" width="94" height="24" fill="url(#label-blue)" rx="5" />
+        <text x="687" y="286" font-size="15.8" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">显示器件</text>
+      </g>
+      <g id="monitor">
+        <path d="M 800 198 L 841 235 L 800 272 L 759 235 Z" fill="url(#node-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" filter="url(#node-lift)" />
+        <g><path d="M 785.75000 222.33333 L 814.25000 222.33333 L 814.25000 241.33333 L 785.75000 241.33333 Z M 796.83333 241.33333 L 795.25000 247.66667 M 803.16667 241.33333 L 804.75000 247.66667 M 793.66667 247.66667 L 806.33333 247.66667" fill="none" stroke="#FFFFFF" stroke-width="2.40000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <rect x="753" y="277" width="94" height="24" fill="url(#label-blue)" rx="5" />
+        <text x="800" y="294" font-size="15.8" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">智能终端</text>
+      </g>
+      <g id="network">
+        <path d="M 913 190 L 954 227 L 913 264 L 872 227 Z" fill="url(#node-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" filter="url(#node-lift)" />
+        <g><path d="M 913.00000 215.91667 L 901.91667 236.50000 L 924.08333 236.50000 Z M 916.16667 215.91667 C 916.16667 217.66557 914.74890 219.08333 913.00000 219.08333 C 911.25110 219.08333 909.83333 217.66557 909.83333 215.91667 C 909.83333 214.16776 911.25110 212.75000 913.00000 212.75000 C 914.74890 212.75000 916.16667 214.16776 916.16667 215.91667 Z M 905.08333 236.50000 C 905.08333 238.24890 903.66557 239.66667 901.91667 239.66667 C 900.16776 239.66667 898.75000 238.24890 898.75000 236.50000 C 898.75000 234.75110 900.16776 233.33333 901.91667 233.33333 C 903.66557 233.33333 905.08333 234.75110 905.08333 236.50000 Z M 927.25000 236.50000 C 927.25000 238.24890 925.83224 239.66667 924.08333 239.66667 C 922.33443 239.66667 920.91667 238.24890 920.91667 236.50000 C 920.91667 234.75110 922.33443 233.33333 924.08333 233.33333 C 925.83224 233.33333 927.25000 234.75110 927.25000 236.50000 Z" fill="none" stroke="#FFFFFF" stroke-width="2.40000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <rect x="866" y="269" width="94" height="24" fill="url(#label-blue)" rx="5" />
+        <text x="913" y="286" font-size="15.8" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">物联应用</text>
+      </g>
+    </g>
+    <g id="capability">
+      <g id="capability-1">
+        <ellipse cx="574.0" cy="423" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="574.0" cy="386" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="574.0" y="384" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">交付</text>
+        <text x="574.0" y="406" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">保障</text>
+      </g>
+      <path d="M 628.0 390 l 5 4 l -5 4 Z" fill="#9CC6F7" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="capability-2">
+        <ellipse cx="687.0" cy="430" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="687.0" cy="393" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="687.0" y="391" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">成本</text>
+        <text x="687.0" y="413" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">竞争</text>
+      </g>
+      <path d="M 741.0 390 l 5 4 l -5 4 Z" fill="#9CC6F7" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="capability-3">
+        <ellipse cx="800.0" cy="430" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="800.0" cy="393" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="800.0" y="391" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">供应</text>
+        <text x="800.0" y="413" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">韧性</text>
+      </g>
+      <path d="M 854.0 390 l 5 4 l -5 4 Z" fill="#9CC6F7" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="capability-4">
+        <ellipse cx="913.0" cy="430" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="913.0" cy="393" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="913.0" y="391" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">质量</text>
+        <text x="913.0" y="413" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">稳定</text>
+      </g>
+      <path d="M 967.0 390 l 5 4 l -5 4 Z" fill="#9CC6F7" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="capability-5">
+        <ellipse cx="1026.0" cy="423" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="1026.0" cy="386" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="1026.0" y="384" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">绿色</text>
+        <text x="1026.0" y="406" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">低碳</text>
+      </g>
+    </g>
+    <g id="coordination">
+      <g id="coordination-1">
+        <ellipse cx="500.0" cy="565" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="500.0" cy="528" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="500.0" y="526" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">计划</text>
+        <text x="500.0" y="548" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">协同</text>
+      </g>
+      <path d="M 557.5 532 l 5 4 l -5 4 Z" fill="#9CC6F7" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="coordination-2">
+        <ellipse cx="620.0" cy="572" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="620.0" cy="535" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="620.0" y="533" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">采购</text>
+        <text x="620.0" y="555" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">协同</text>
+      </g>
+      <path d="M 677.5 532 l 5 4 l -5 4 Z" fill="#9CC6F7" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="coordination-3">
+        <ellipse cx="740.0" cy="572" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="740.0" cy="535" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="740.0" y="533" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">库存</text>
+        <text x="740.0" y="555" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">协同</text>
+      </g>
+      <path d="M 797.5 532 l 5 4 l -5 4 Z" fill="#9CC6F7" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="coordination-4">
+        <ellipse cx="860.0" cy="572" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="860.0" cy="535" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="860.0" y="533" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">生产</text>
+        <text x="860.0" y="555" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">协同</text>
+      </g>
+      <path d="M 917.5 532 l 5 4 l -5 4 Z" fill="#9CC6F7" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="coordination-5">
+        <ellipse cx="980.0" cy="572" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="980.0" cy="535" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="980.0" y="533" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">生产</text>
+        <text x="980.0" y="555" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">协同</text>
+      </g>
+      <path d="M 1037.5 532 l 5 4 l -5 4 Z" fill="#9CC6F7" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="coordination-6">
+        <ellipse cx="1100.0" cy="565" rx="36" ry="5" fill="url(#shadow-floor)" />
+        <circle cx="1100.0" cy="528" r="37" fill="url(#node-blue)" filter="url(#node-lift)" />
+        <text x="1100.0" y="526" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">供应商</text>
+        <text x="1100.0" y="548" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">协同</text>
+      </g>
+    </g>
+    <g id="digital-icons">
+      <g id="data">
+        <path d="M 591 652 l 43 24 v 37 l -43 24 l -43 -24 v -37 Z" fill="url(#hex-face)" stroke="#74AAEF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 591 667 l 29 16 v 28 l -29 16 l -29 -16 v -28 Z" fill="url(#node-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <g><path d="M 580.66667 690.54167 C 580.66667 685.37500 601.33333 685.37500 601.33333 690.54167 C 601.33333 695.70833 580.66667 695.70833 580.66667 690.54167 Z M 580.66667 690.54167 L 580.66667 703.45833 C 580.66667 708.62500 601.33333 708.62500 601.33333 703.45833 L 601.33333 690.54167 M 580.66667 697.00000 C 580.66667 702.16667 601.33333 702.16667 601.33333 697.00000" fill="none" stroke="#FFFFFF" stroke-width="2.40000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <rect x="541" y="736" width="100" height="25" fill="url(#label-blue)" rx="5" />
+        <text x="591" y="754" font-size="15.4" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">数据治理</text>
+      </g>
+      <g id="dashboard">
+        <path d="M 730 660 l 43 24 v 37 l -43 24 l -43 -24 v -37 Z" fill="url(#hex-face)" stroke="#74AAEF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 730 675 l 29 16 v 28 l -29 16 l -29 -16 v -28 Z" fill="url(#node-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <g><path d="M 719.66667 694.66667 L 740.33333 694.66667 L 740.33333 715.33333 L 719.66667 715.33333 Z M 719.66667 701.12500 L 740.33333 701.12500 M 727.41667 701.12500 L 727.41667 715.33333 M 731.29167 710.16667 L 733.87500 706.29167 L 737.75000 710.16667" fill="none" stroke="#FFFFFF" stroke-width="2.40000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <rect x="680" y="744" width="100" height="25" fill="url(#label-blue)" rx="5" />
+        <text x="730" y="762" font-size="15.4" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">采集集成</text>
+      </g>
+      <g id="layers">
+        <path d="M 870 660 l 43 24 v 37 l -43 24 l -43 -24 v -37 Z" fill="url(#hex-face)" stroke="#74AAEF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 870 675 l 29 16 v 28 l -29 16 l -29 -16 v -28 Z" fill="url(#node-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <g><path d="M 858.37500 699.83333 L 870.00000 693.37500 L 881.62500 699.83333 L 870.00000 706.29167 Z M 858.37500 705.00000 L 870.00000 711.45833 L 881.62500 705.00000 M 858.37500 710.16667 L 870.00000 716.62500 L 881.62500 710.16667" fill="none" stroke="#FFFFFF" stroke-width="2.40000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <rect x="820" y="744" width="100" height="25" fill="url(#label-blue)" rx="5" />
+        <text x="870" y="762" font-size="15.4" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">智能分析</text>
+      </g>
+      <g id="trend">
+        <path d="M 1009 652 l 43 24 v 37 l -43 24 l -43 -24 v -37 Z" fill="url(#hex-face)" stroke="#74AAEF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 1009 667 l 29 16 v 28 l -29 16 l -29 -16 v -28 Z" fill="url(#node-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+        <g><path d="M 998.66667 686.66667 L 998.66667 707.33333 L 1019.33333 707.33333 M 1002.54167 700.87500 L 1009.00000 694.41667 L 1012.87500 698.29167 L 1019.33333 690.54167 M 1014.16667 690.54167 L 1019.33333 690.54167 L 1019.33333 695.70833" fill="none" stroke="#FFFFFF" stroke-width="2.40000" stroke-linecap="round" stroke-linejoin="round" /></g>
+        <rect x="959" y="736" width="100" height="25" fill="url(#label-blue)" rx="5" />
+        <text x="1009" y="754" font-size="15.4" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">运营决策</text>
+      </g>
+    </g>
+    <g id="layer-connections">
+      <path d="M 473 207 H 530.2 Q 540.2 207 545.2 216 L 585 269" fill="none" stroke="#A1C6F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="585" cy="269" r="5.7" fill="#FFFFFF" stroke="#5B9EF2" stroke-width="1.3" />
+      <path d="M 394 346 H 443.4 Q 453.4 346 458.4 355 L 493 418" fill="none" stroke="#A1C6F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="493" cy="418" r="5.7" fill="#FFFFFF" stroke="#5B9EF2" stroke-width="1.3" />
+      <path d="M 326 489 H 367.0 Q 377.0 489 382.0 498 L 411 557" fill="none" stroke="#A1C6F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="411" cy="557" r="5.7" fill="#FFFFFF" stroke="#5B9EF2" stroke-width="1.3" />
+      <path d="M 319 639 H 395.4 Q 405.4 639 410.4 648 L 463 727" fill="none" stroke="#A1C6F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="463" cy="727" r="5.7" fill="#FFFFFF" stroke="#5B9EF2" stroke-width="1.3" />
+      <path d="M 1127 207 H 1069.8 Q 1059.8 207 1054.8 216 L 1015 269" fill="none" stroke="#A1C6F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="1015" cy="269" r="5.7" fill="#FFFFFF" stroke="#5B9EF2" stroke-width="1.3" />
+      <path d="M 1206 346 H 1156.6 Q 1146.6 346 1141.6 355 L 1107 418" fill="none" stroke="#A1C6F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="1107" cy="418" r="5.7" fill="#FFFFFF" stroke="#5B9EF2" stroke-width="1.3" />
+      <path d="M 1274 489 H 1233.0 Q 1223.0 489 1218.0 498 L 1189 557" fill="none" stroke="#A1C6F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="1189" cy="557" r="5.7" fill="#FFFFFF" stroke="#5B9EF2" stroke-width="1.3" />
+      <path d="M 1281 639 H 1204.6 Q 1194.6 639 1189.6 648 L 1137 727" fill="none" stroke="#A1C6F6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="1137" cy="727" r="5.7" fill="#FFFFFF" stroke="#5B9EF2" stroke-width="1.3" />
+    </g>
+    <g id="analysis-cards">
+      <g id="card-01" data-text-area="235,181,228,110">
+        <rect x="225" y="179" width="248" height="111" fill="url(#card-fill)" rx="12" stroke="#B4D1F5" stroke-width="1" />
+        <rect x="225" y="179" width="248" height="43" fill="url(#card-heading)" rx="10" filter="url(#card-lift)" />
+        <text x="349.0" y="195" font-size="15.5" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">01</text>
+        <text x="349.0" y="215" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">市场需求洞察</text>
+        <line x1="240" y1="255" x2="458" y2="255" stroke="#D5E5F9" stroke-width="1" />
+        <line x1="349.0" y1="230" x2="349.0" y2="283" stroke="#C8DEF8" stroke-width="1" />
+        <text x="287.0" y="248" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">行业趋势</text>
+        <text x="411.0" y="248" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">客户需求</text>
+        <text x="287.0" y="275" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">产品结构</text>
+        <text x="411.0" y="275" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">需求预测</text>
+      </g>
+      <g id="card-02" data-text-area="151,320,233,110">
+        <rect x="141" y="318" width="253" height="111" fill="url(#card-fill)" rx="12" stroke="#B4D1F5" stroke-width="1" />
+        <rect x="141" y="318" width="253" height="43" fill="url(#card-heading)" rx="10" filter="url(#card-lift)" />
+        <text x="267.5" y="334" font-size="15.5" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">02</text>
+        <text x="267.5" y="354" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">供应保障与交付</text>
+        <line x1="156" y1="394" x2="379" y2="394" stroke="#D5E5F9" stroke-width="1" />
+        <line x1="267.5" y1="369" x2="267.5" y2="422" stroke="#C8DEF8" stroke-width="1" />
+        <text x="204.25" y="387" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">物料供需</text>
+        <text x="330.75" y="387" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">采购交付</text>
+        <text x="204.25" y="414" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">产能协同</text>
+        <text x="330.75" y="414" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">风险应对</text>
+      </g>
+      <g id="card-03" data-text-area="93,463,223,110">
+        <rect x="83" y="461" width="243" height="111" fill="url(#card-fill)" rx="12" stroke="#B4D1F5" stroke-width="1" />
+        <rect x="83" y="461" width="243" height="43" fill="url(#card-heading)" rx="10" filter="url(#card-lift)" />
+        <text x="204.5" y="477" font-size="15.5" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">03</text>
+        <text x="204.5" y="497" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">库存与周转优化</text>
+        <line x1="98" y1="537" x2="311" y2="537" stroke="#D5E5F9" stroke-width="1" />
+        <line x1="204.5" y1="512" x2="204.5" y2="565" stroke="#C8DEF8" stroke-width="1" />
+        <text x="143.75" y="530" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">库存结构</text>
+        <text x="265.25" y="530" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">呆滞管控</text>
+        <text x="143.75" y="557" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">周转效率</text>
+        <text x="265.25" y="557" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">备料策略</text>
+      </g>
+      <g id="card-04" data-text-area="91,613,218,110">
+        <rect x="81" y="611" width="238" height="111" fill="url(#card-fill)" rx="12" stroke="#B4D1F5" stroke-width="1" />
+        <rect x="81" y="611" width="238" height="43" fill="url(#card-heading)" rx="10" filter="url(#card-lift)" />
+        <text x="200.0" y="627" font-size="15.5" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">04</text>
+        <text x="200.0" y="647" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">采购成本优化</text>
+        <line x1="96" y1="687" x2="304" y2="687" stroke="#D5E5F9" stroke-width="1" />
+        <line x1="200.0" y1="662" x2="200.0" y2="715" stroke="#C8DEF8" stroke-width="1" />
+        <text x="140.5" y="680" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">价格策略</text>
+        <text x="259.5" y="680" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">成本分析</text>
+        <text x="140.5" y="707" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">替代选型</text>
+        <text x="259.5" y="707" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">降本项目</text>
+      </g>
+      <g id="card-05" data-text-area="1137,181,228,110">
+        <rect x="1127" y="179" width="248" height="111" fill="url(#card-fill)" rx="12" stroke="#B4D1F5" stroke-width="1" />
+        <rect x="1127" y="179" width="248" height="43" fill="url(#card-heading)" rx="10" filter="url(#card-lift)" />
+        <text x="1251.0" y="195" font-size="15.5" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">05</text>
+        <text x="1251.0" y="215" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">供应商协同管理</text>
+        <line x1="1142" y1="255" x2="1360" y2="255" stroke="#D5E5F9" stroke-width="1" />
+        <line x1="1251.0" y1="230" x2="1251.0" y2="283" stroke="#C8DEF8" stroke-width="1" />
+        <text x="1189.0" y="248" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">供应商分级</text>
+        <text x="1313.0" y="248" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">绩效评价</text>
+        <text x="1189.0" y="275" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">产能保障</text>
+        <text x="1313.0" y="275" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">协同改善</text>
+      </g>
+      <g id="card-06" data-text-area="1216,320,233,110">
+        <rect x="1206" y="318" width="253" height="111" fill="url(#card-fill)" rx="12" stroke="#B4D1F5" stroke-width="1" />
+        <rect x="1206" y="318" width="253" height="43" fill="url(#card-heading)" rx="10" filter="url(#card-lift)" />
+        <text x="1332.5" y="334" font-size="15.5" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">06</text>
+        <text x="1332.5" y="354" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">质量与风险管理</text>
+        <line x1="1221" y1="394" x2="1444" y2="394" stroke="#D5E5F9" stroke-width="1" />
+        <line x1="1332.5" y1="369" x2="1332.5" y2="422" stroke="#C8DEF8" stroke-width="1" />
+        <text x="1269.25" y="387" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">来料质量</text>
+        <text x="1395.75" y="387" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">过程风险</text>
+        <text x="1269.25" y="414" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">供应风险</text>
+        <text x="1395.75" y="414" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">合规管理</text>
+      </g>
+      <g id="card-07" data-text-area="1284,463,223,110">
+        <rect x="1274" y="461" width="243" height="111" fill="url(#card-fill)" rx="12" stroke="#B4D1F5" stroke-width="1" />
+        <rect x="1274" y="461" width="243" height="43" fill="url(#card-heading)" rx="10" filter="url(#card-lift)" />
+        <text x="1395.5" y="477" font-size="15.5" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">07</text>
+        <text x="1395.5" y="497" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">数字化运营提升</text>
+        <line x1="1289" y1="537" x2="1502" y2="537" stroke="#D5E5F9" stroke-width="1" />
+        <line x1="1395.5" y1="512" x2="1395.5" y2="565" stroke="#C8DEF8" stroke-width="1" />
+        <text x="1334.75" y="530" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">数据看板</text>
+        <text x="1456.25" y="530" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">运营预警</text>
+        <text x="1334.75" y="557" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">智能分析</text>
+        <text x="1456.25" y="557" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">闭环管理</text>
+      </g>
+      <g id="card-08" data-text-area="1291,613,218,110">
+        <rect x="1281" y="611" width="238" height="111" fill="url(#card-fill)" rx="12" stroke="#B4D1F5" stroke-width="1" />
+        <rect x="1281" y="611" width="238" height="43" fill="url(#card-heading)" rx="10" filter="url(#card-lift)" />
+        <text x="1400.0" y="627" font-size="15.5" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">08</text>
+        <text x="1400.0" y="647" font-size="18" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">绿色与可持续供应链</text>
+        <line x1="1296" y1="687" x2="1504" y2="687" stroke="#D5E5F9" stroke-width="1" />
+        <line x1="1400.0" y1="662" x2="1400.0" y2="715" stroke="#C8DEF8" stroke-width="1" />
+        <text x="1340.5" y="680" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">绿色采购</text>
+        <text x="1459.5" y="680" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">低碳协同</text>
+        <text x="1340.5" y="707" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">ESG管理</text>
+        <text x="1459.5" y="707" font-size="15" font-family="Microsoft YaHei" font-weight="700" fill="#124273" text-anchor="middle">循环利用</text>
+      </g>
+    </g>
+  </g>
+</g>
+

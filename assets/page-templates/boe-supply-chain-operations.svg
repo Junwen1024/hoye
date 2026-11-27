@@ -1,0 +1,253 @@
+<g xmlns="http://www.w3.org/2000/svg" id="generated-content" data-template="body">
+  <defs>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EEF6FF" stop-opacity="0.17" />
+      <stop offset="0.49" stop-color="#B6D3FA" stop-opacity="0.39" />
+      <stop offset="1" stop-color="#EEF6FF" stop-opacity="0.13" />
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D6E9FD" stop-opacity="0.34" />
+      <stop offset="0.6" stop-color="#7BAEF1" stop-opacity="0.65" />
+      <stop offset="1" stop-color="#C7DDFC" stop-opacity="0.31" />
+    </linearGradient>
+    <linearGradient id="left-pill" x1="0" y1="0" x2="1" y2="0.22">
+      <stop offset="0" stop-color="#1475E1" stop-opacity="1" />
+      <stop offset="1" stop-color="#0044C8" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="right-pill" x1="0" y1="0" x2="1" y2="0.18">
+      <stop offset="0" stop-color="#0878DC" stop-opacity="1" />
+      <stop offset="1" stop-color="#0287E3" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="icon-white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="1" stop-color="#EAF3FE" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="core-disc">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.98" />
+      <stop offset="0.68" stop-color="#FFFFFF" stop-opacity="0.94" />
+      <stop offset="1" stop-color="#F5FAFF" stop-opacity="0.87" />
+    </radialGradient>
+    <linearGradient id="core-rim" x1="0" y1="0" x2="1" y2="0.7">
+      <stop offset="0" stop-color="#81BFFF" stop-opacity="1" />
+      <stop offset="0.48" stop-color="#0878E4" stop-opacity="1" />
+      <stop offset="1" stop-color="#0653C5" stop-opacity="1" />
+    </linearGradient>
+    <radialGradient id="research">
+      <stop offset="0" stop-color="#004BCB" stop-opacity="1" />
+      <stop offset="0.72" stop-color="#105CD0" stop-opacity="1" />
+      <stop offset="1" stop-color="#3D7AE3" stop-opacity="1" />
+    </radialGradient>
+    <radialGradient id="optimise">
+      <stop offset="0" stop-color="#007ADC" stop-opacity="1" />
+      <stop offset="0.74" stop-color="#0081E2" stop-opacity="1" />
+      <stop offset="1" stop-color="#36AEF1" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="arrow-yellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FEE2A6" stop-opacity="1" />
+      <stop offset="1" stop-color="#FFD06C" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="arrow-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#85BBFA" stop-opacity="0.78" />
+      <stop offset="1" stop-color="#5BA1ED" stop-opacity="0.89" />
+    </linearGradient>
+    <linearGradient id="summary-tint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCEAFF" stop-opacity="0.57" />
+      <stop offset="1" stop-color="#F0F6FE" stop-opacity="0.79" />
+    </linearGradient>
+    <linearGradient id="metric" x1="0" y1="0" x2="1" y2="0.78">
+      <stop offset="0" stop-color="#3379E3" stop-opacity="1" />
+      <stop offset="0.51" stop-color="#0755CD" stop-opacity="1" />
+      <stop offset="1" stop-color="#176AD9" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="platform" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C6E8FB" stop-opacity="0.56" />
+      <stop offset="1" stop-color="#9CCDF3" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="platform-edge" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0" stop-color="#74B9FA" stop-opacity="0.51" />
+      <stop offset="1" stop-color="#1175D5" stop-opacity="0.96" />
+    </linearGradient>
+    <filter id="pill-lift" x="-70%" y="-90%" width="240%" height="280%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#226DE0" flood-opacity="0.37" />
+    </filter>
+    <filter id="ring-lift" x="-70%" y="-90%" width="240%" height="280%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#77ABE5" flood-opacity="0.23" />
+    </filter>
+    <filter id="research-lift" x="-70%" y="-90%" width="240%" height="280%">
+      <feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#235FDB" flood-opacity="0.37" />
+    </filter>
+    <filter id="optimise-lift" x="-70%" y="-90%" width="240%" height="280%">
+      <feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#159AE9" flood-opacity="0.38" />
+    </filter>
+  </defs>
+  <g id="header-title" data-safe-area="110,48,1310,77">
+    <text x="110" y="64" font-size="34" font-family="Microsoft YaHei" font-weight="700" fill="#111214" text-anchor="start">供应链运营分析与优化策略</text>
+  </g>
+  <g id="body-content" data-safe-area="76,140,1448,710">
+    <g id="decorative-sweeps">
+      <path d="M 94 192 C 367 252 552 200 800 270 C 1048 200 1233 252 1506 192 C 1463 326 1482 502 1512 635 C 1325 611 1146 542 800 548 C 454 542 275 611 88 635 C 118 502 137 326 94 192 Z" fill="url(#ribbon)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 305 143 Q 494 252 800 238 Q 1106 252 1295 143" fill="none" stroke="url(#sweep)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 350 145 Q 515 234 800 224 Q 1085 234 1250 145" fill="none" stroke="url(#sweep)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.63" />
+    </g>
+    <g id="connector-curves">
+      <path d="M 458 234 C 532 234 627 335 627 335" fill="none" stroke="#76ADFA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.79" />
+      <path d="M 458 234 l 7 -3 l -2 3 l 2 3 Z" fill="#76ADFA" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 1142 234 C 1068 234 973 335 973 335" fill="none" stroke="#76ADFA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.79" />
+      <path d="M 1142 234 l -7 -3 l 2 3 l -2 3 Z" fill="#76ADFA" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 458 315 C 532 315 627 365 627 365" fill="none" stroke="#76ADFA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.79" />
+      <path d="M 458 315 l 7 -3 l -2 3 l 2 3 Z" fill="#76ADFA" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 1142 315 C 1068 315 973 365 973 365" fill="none" stroke="#76ADFA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.79" />
+      <path d="M 1142 315 l -7 -3 l 2 3 l -2 3 Z" fill="#76ADFA" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 458 396 C 532 396 627 395 627 395" fill="none" stroke="#76ADFA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.79" />
+      <path d="M 458 396 l 7 -3 l -2 3 l 2 3 Z" fill="#76ADFA" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 1142 396 C 1068 396 973 395 973 395" fill="none" stroke="#76ADFA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.79" />
+      <path d="M 1142 396 l -7 -3 l 2 3 l -2 3 Z" fill="#76ADFA" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 458 477 C 532 477 627 425 627 425" fill="none" stroke="#76ADFA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.79" />
+      <path d="M 458 477 l 7 -3 l -2 3 l 2 3 Z" fill="#76ADFA" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 1142 477 C 1068 477 973 425 973 425" fill="none" stroke="#76ADFA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.79" />
+      <path d="M 1142 477 l -7 -3 l 2 3 l -2 3 Z" fill="#76ADFA" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 458 558 C 532 558 627 455 627 455" fill="none" stroke="#76ADFA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.79" />
+      <path d="M 458 558 l 7 -3 l -2 3 l 2 3 Z" fill="#76ADFA" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 1142 558 C 1068 558 973 455 973 455" fill="none" stroke="#76ADFA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.79" />
+      <path d="M 1142 558 l -7 -3 l 2 3 l -2 3 Z" fill="#76ADFA" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="research-and-strategy">
+      <circle cx="800" cy="400" r="252" fill="url(#core-disc)" stroke="url(#core-rim)" stroke-width="2.1" />
+      <circle cx="800" cy="400" r="237" fill="none" stroke="#4A92ED" stroke-width="1.15" stroke-dasharray="4,4" />
+      <text x="800" y="227" font-size="27" font-family="Microsoft YaHei" font-weight="700" fill="#111214" text-anchor="middle">供应链运营分析</text>
+      <text x="800" y="594" font-size="25" font-family="Microsoft YaHei" font-weight="700" fill="#111214" text-anchor="middle">数据驱动  持续提升</text>
+      <path d="M 784 258 H 816 V 296 H 831 L 800 328 L 769 296 H 784 Z" fill="url(#arrow-yellow)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 784 542 H 816 V 506 H 831 L 800 473 L 769 506 H 784 Z" fill="url(#arrow-yellow)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <g id="bars">
+        <circle cx="707" cy="400" r="93" fill="url(#research)" filter="url(#research-lift)" />
+        <path d="M 685.333 393.333 L 728.667 393.333 M 689.667 393.333 L 689.667 382.500 L 696.167 382.500 L 696.167 393.333 M 702.667 393.333 L 702.667 376.000 L 709.167 376.000 L 709.167 393.333 M 715.667 393.333 L 715.667 367.333 L 722.167 367.333 L 722.167 393.333 M 689.667 376.000 L 702.667 365.167 L 709.167 369.500 L 724.333 356.500 M 717.833 356.500 L 724.333 356.500 L 724.333 363.000" fill="none" stroke="#FFFFFF" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="707" y="439" font-size="26" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">运营研究</text>
+      </g>
+      <g id="layers">
+        <circle cx="893" cy="400" r="93" fill="url(#optimise)" filter="url(#optimise-lift)" />
+        <path d="M 871.333 363.000 L 893.000 354.333 L 914.667 363.000 L 893.000 373.833 Z M 873.500 373.833 L 893.000 382.500 L 912.500 373.833 M 873.500 384.667 L 893.000 393.333 L 912.500 384.667" fill="none" stroke="#FFFFFF" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="893" y="439" font-size="26" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">优化策略</text>
+      </g>
+    </g>
+    <g id="left-column">
+      <g id="left-row-1" data-text-area="213,213,234,42">
+        <rect x="205" y="207" width="250" height="54" fill="url(#left-pill)" rx="27" filter="url(#pill-lift)" />
+        <text x="330" y="241" font-size="21" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">采购与交付分析</text>
+        <circle cx="151" cy="230" r="42" fill="url(#icon-white)" stroke="#8CB9F5" stroke-width="1" filter="url(#ring-lift)" />
+        <path d="M 133.500 219.500 L 154.500 219.500 L 154.500 238.750 L 144.000 238.750 M 137.000 238.750 L 133.500 238.750 L 133.500 219.500 M 154.500 224.750 L 163.250 224.750 L 168.500 231.750 L 168.500 238.750 L 165.000 238.750 M 154.500 238.750 L 158.000 238.750 M 158.000 224.750 L 158.000 231.750 L 168.500 231.750 M 131.750 224.750 L 140.500 224.750 M 131.750 230.000 L 138.750 230.000 M 144.000 238.750 C 144.000 240.683 142.433 242.250 140.500 242.250 C 138.567 242.250 137.000 240.683 137.000 238.750 C 137.000 236.817 138.567 235.250 140.500 235.250 C 142.433 235.250 144.000 236.817 144.000 238.750 Z M 165.000 238.750 C 165.000 240.683 163.433 242.250 161.500 242.250 C 159.567 242.250 158.000 240.683 158.000 238.750 C 158.000 236.817 159.567 235.250 161.500 235.250 C 163.433 235.250 165.000 236.817 165.000 238.750 Z" fill="none" stroke="#0866D4" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 192 227 L 198 234 L 192 241" fill="none" stroke="#3B87E5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="left-row-2" data-text-area="213,294,234,42">
+        <rect x="205" y="288" width="250" height="54" fill="url(#left-pill)" rx="27" filter="url(#pill-lift)" />
+        <text x="330" y="322" font-size="21" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">物料供需分析</text>
+        <circle cx="151" cy="311" r="42" fill="url(#icon-white)" stroke="#8CB9F5" stroke-width="1" filter="url(#ring-lift)" />
+        <path d="M 151.000 293.500 L 159.750 298.750 L 159.750 307.500 L 151.000 312.750 L 142.250 307.500 L 142.250 298.750 Z M 142.250 298.750 L 151.000 304.000 L 159.750 298.750 M 151.000 304.000 L 151.000 312.750 M 140.500 307.500 L 149.250 312.750 L 149.250 321.500 L 140.500 326.750 L 131.750 321.500 L 131.750 312.750 Z M 131.750 312.750 L 140.500 318.000 L 149.250 312.750 M 140.500 318.000 L 140.500 326.750 M 161.500 307.500 L 170.250 312.750 L 170.250 321.500 L 161.500 326.750 L 152.750 321.500 L 152.750 312.750 Z M 152.750 312.750 L 161.500 318.000 L 170.250 312.750 M 161.500 318.000 L 161.500 326.750" fill="none" stroke="#0866D4" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 192 308 L 198 315 L 192 322" fill="none" stroke="#3B87E5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="left-row-3" data-text-area="213,375,234,42">
+        <rect x="205" y="369" width="250" height="54" fill="url(#left-pill)" rx="27" filter="url(#pill-lift)" />
+        <text x="330" y="403" font-size="21" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">库存周转分析</text>
+        <circle cx="151" cy="392" r="42" fill="url(#icon-white)" stroke="#8CB9F5" stroke-width="1" filter="url(#ring-lift)" />
+        <path d="M 133.500 388.500 L 151.000 376.250 L 168.500 388.500 M 137.000 386.750 L 137.000 407.750 L 145.750 407.750 L 145.750 393.750 L 156.250 393.750 L 156.250 407.750 L 165.000 407.750 L 165.000 386.750 M 147.500 400.750 L 154.500 400.750 M 149.250 404.250 L 152.750 404.250" fill="none" stroke="#0866D4" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 192 389 L 198 396 L 192 403" fill="none" stroke="#3B87E5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="left-row-4" data-text-area="213,456,234,42">
+        <rect x="205" y="450" width="250" height="54" fill="url(#left-pill)" rx="27" filter="url(#pill-lift)" />
+        <text x="330" y="484" font-size="21" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">供应商表现分析</text>
+        <circle cx="151" cy="473" r="42" fill="url(#icon-white)" stroke="#8CB9F5" stroke-width="1" filter="url(#ring-lift)" />
+        <path d="M 151.000 455.500 C 156.250 459.000 163.250 460.750 166.750 460.750 L 166.750 473.000 C 166.750 481.750 161.500 487.000 151.000 490.500 C 140.500 487.000 135.250 481.750 135.250 473.000 L 135.250 460.750 C 138.750 460.750 145.750 459.000 151.000 455.500 Z M 142.250 473.000 L 147.500 478.250 L 159.750 466.000" fill="none" stroke="#0866D4" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 192 470 L 198 477 L 192 484" fill="none" stroke="#3B87E5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="left-row-5" data-text-area="213,537,234,42">
+        <rect x="205" y="531" width="250" height="54" fill="url(#left-pill)" rx="27" filter="url(#pill-lift)" />
+        <text x="330" y="565" font-size="21" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">成本结构分析</text>
+        <circle cx="151" cy="554" r="42" fill="url(#icon-white)" stroke="#8CB9F5" stroke-width="1" filter="url(#ring-lift)" />
+        <path d="M 133.500 568.000 L 168.500 568.000 M 137.000 568.000 L 137.000 559.250 L 142.250 559.250 L 142.250 568.000 M 147.500 568.000 L 147.500 554.000 L 152.750 554.000 L 152.750 568.000 M 158.000 568.000 L 158.000 547.000 L 163.250 547.000 L 163.250 568.000 M 137.000 554.000 L 147.500 545.250 L 152.750 548.750 L 165.000 538.250 M 159.750 538.250 L 165.000 538.250 L 165.000 543.500" fill="none" stroke="#0866D4" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 192 551 L 198 558 L 192 565" fill="none" stroke="#3B87E5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </g>
+    <g id="right-column">
+      <g id="right-row-1" data-text-area="1153,213,234,42">
+        <rect x="1145" y="207" width="250" height="54" fill="url(#right-pill)" rx="27" filter="url(#pill-lift)" />
+        <text x="1270" y="241" font-size="21" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">供需协同优化</text>
+        <circle cx="1449" cy="230" r="42" fill="url(#icon-white)" stroke="#8CB9F5" stroke-width="1" filter="url(#ring-lift)" />
+        <path d="M 1445.500 212.500 L 1452.500 212.500 L 1454.250 217.750 L 1457.750 219.500 L 1463.000 217.750 L 1466.500 224.750 L 1463.000 228.250 L 1463.000 231.750 L 1466.500 235.250 L 1463.000 242.250 L 1457.750 240.500 L 1454.250 242.250 L 1452.500 247.500 L 1445.500 247.500 L 1443.750 242.250 L 1440.250 240.500 L 1435.000 242.250 L 1431.500 235.250 L 1435.000 231.750 L 1435.000 228.250 L 1431.500 224.750 L 1435.000 217.750 L 1440.250 219.500 L 1443.750 217.750 Z M 1456.000 230.000 C 1456.000 233.866 1452.866 237.000 1449.000 237.000 C 1445.134 237.000 1442.000 233.866 1442.000 230.000 C 1442.000 226.134 1445.134 223.000 1449.000 223.000 C 1452.866 223.000 1456.000 226.134 1456.000 230.000 Z" fill="none" stroke="#0866D4" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 1409 227 L 1403 234 L 1409 241" fill="none" stroke="#3B87E5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="right-row-2" data-text-area="1153,294,234,42">
+        <rect x="1145" y="288" width="250" height="54" fill="url(#right-pill)" rx="27" filter="url(#pill-lift)" />
+        <text x="1270" y="322" font-size="21" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">库存结构优化</text>
+        <circle cx="1449" cy="311" r="42" fill="url(#icon-white)" stroke="#8CB9F5" stroke-width="1" filter="url(#ring-lift)" />
+        <path d="M 1436.750 298.750 L 1445.500 307.500 M 1452.500 307.500 L 1461.250 298.750 M 1436.750 323.250 L 1445.500 314.500 M 1452.500 314.500 L 1461.250 323.250 M 1454.250 311.000 C 1454.250 313.899 1451.899 316.250 1449.000 316.250 C 1446.101 316.250 1443.750 313.899 1443.750 311.000 C 1443.750 308.101 1446.101 305.750 1449.000 305.750 C 1451.899 305.750 1454.250 308.101 1454.250 311.000 Z M 1438.500 297.000 C 1438.500 298.933 1436.933 300.500 1435.000 300.500 C 1433.067 300.500 1431.500 298.933 1431.500 297.000 C 1431.500 295.067 1433.067 293.500 1435.000 293.500 C 1436.933 293.500 1438.500 295.067 1438.500 297.000 Z M 1466.500 297.000 C 1466.500 298.933 1464.933 300.500 1463.000 300.500 C 1461.067 300.500 1459.500 298.933 1459.500 297.000 C 1459.500 295.067 1461.067 293.500 1463.000 293.500 C 1464.933 293.500 1466.500 295.067 1466.500 297.000 Z M 1438.500 325.000 C 1438.500 326.933 1436.933 328.500 1435.000 328.500 C 1433.067 328.500 1431.500 326.933 1431.500 325.000 C 1431.500 323.067 1433.067 321.500 1435.000 321.500 C 1436.933 321.500 1438.500 323.067 1438.500 325.000 Z M 1466.500 325.000 C 1466.500 326.933 1464.933 328.500 1463.000 328.500 C 1461.067 328.500 1459.500 326.933 1459.500 325.000 C 1459.500 323.067 1461.067 321.500 1463.000 321.500 C 1464.933 321.500 1466.500 323.067 1466.500 325.000 Z" fill="none" stroke="#0866D4" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 1409 308 L 1403 315 L 1409 322" fill="none" stroke="#3B87E5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="right-row-3" data-text-area="1153,375,234,42">
+        <rect x="1145" y="369" width="250" height="54" fill="url(#right-pill)" rx="27" filter="url(#pill-lift)" />
+        <text x="1270" y="403" font-size="21" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">采购成本优化</text>
+        <circle cx="1449" cy="392" r="42" fill="url(#icon-white)" stroke="#8CB9F5" stroke-width="1" filter="url(#ring-lift)" />
+        <path d="M 1452.500 379.750 C 1452.500 372.750 1431.500 372.750 1431.500 379.750 C 1431.500 386.750 1452.500 386.750 1452.500 379.750 Z M 1431.500 379.750 L 1431.500 399.000 C 1431.500 404.250 1443.750 406.000 1449.000 402.500 M 1431.500 388.500 C 1431.500 393.750 1443.750 395.500 1450.750 392.000 M 1431.500 395.500 C 1431.500 400.750 1443.750 400.750 1449.000 399.000 M 1466.500 393.750 C 1466.500 388.500 1449.000 388.500 1449.000 393.750 C 1449.000 399.000 1466.500 399.000 1466.500 393.750 Z M 1449.000 393.750 L 1449.000 404.250 C 1449.000 409.500 1466.500 409.500 1466.500 404.250 L 1466.500 393.750 M 1449.000 399.000 C 1449.000 404.250 1466.500 404.250 1466.500 399.000" fill="none" stroke="#0866D4" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 1409 389 L 1403 396 L 1409 403" fill="none" stroke="#3B87E5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="right-row-4" data-text-area="1153,456,234,42">
+        <rect x="1145" y="450" width="250" height="54" fill="url(#right-pill)" rx="27" filter="url(#pill-lift)" />
+        <text x="1270" y="484" font-size="21" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">交付流程优化</text>
+        <circle cx="1449" cy="473" r="42" fill="url(#icon-white)" stroke="#8CB9F5" stroke-width="1" filter="url(#ring-lift)" />
+        <path d="M 1436.750 464.250 C 1439.216 459.794 1443.907 457.028 1449.000 457.028 C 1454.093 457.028 1458.784 459.794 1461.250 464.250 M 1457.750 459.000 L 1463.000 464.250 L 1456.000 466.000 M 1461.250 481.750 C 1458.784 486.206 1454.093 488.972 1449.000 488.972 C 1443.907 488.972 1439.216 486.206 1436.750 481.750 M 1440.250 487.000 L 1435.000 481.750 L 1442.000 480.000 M 1433.250 469.500 L 1433.250 476.500 M 1464.750 469.500 L 1464.750 476.500" fill="none" stroke="#0866D4" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 1409 470 L 1403 477 L 1409 484" fill="none" stroke="#3B87E5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g id="right-row-5" data-text-area="1153,537,234,42">
+        <rect x="1145" y="531" width="250" height="54" fill="url(#right-pill)" rx="27" filter="url(#pill-lift)" />
+        <text x="1270" y="565" font-size="21" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">供应商管理优化</text>
+        <circle cx="1449" cy="554" r="42" fill="url(#icon-white)" stroke="#8CB9F5" stroke-width="1" filter="url(#ring-lift)" />
+        <path d="M 1454.250 545.250 C 1454.250 548.149 1451.899 550.500 1449.000 550.500 C 1446.101 550.500 1443.750 548.149 1443.750 545.250 C 1443.750 542.351 1446.101 540.000 1449.000 540.000 C 1451.899 540.000 1454.250 542.351 1454.250 545.250 Z M 1438.500 568.000 L 1438.500 562.750 C 1438.500 554.000 1459.500 554.000 1459.500 562.750 L 1459.500 568.000 Z M 1440.250 543.500 C 1431.500 538.250 1428.000 550.500 1436.750 554.000 M 1457.750 543.500 C 1466.500 538.250 1470.000 550.500 1461.250 554.000 M 1429.750 566.250 L 1429.750 562.750 C 1429.750 559.250 1432.083 556.917 1436.750 555.750 M 1468.250 566.250 L 1468.250 562.750 C 1468.250 559.250 1465.917 556.917 1461.250 555.750" fill="none" stroke="#0866D4" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 1409 551 L 1403 558 L 1409 565" fill="none" stroke="#3B87E5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </g>
+    <g id="insight-and-value">
+      <path d="M 150 629 h 22 v 29 h 11 l -22 24 l -22 -24 h 11 Z" fill="url(#arrow-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <ellipse cx="161" cy="788" rx="81" ry="13" fill="url(#platform)" stroke="url(#platform-edge)" stroke-width="3.6" filter="url(#ring-lift)" />
+      <rect x="87" y="738" width="148" height="51" fill="url(#left-pill)" rx="13" filter="url(#pill-lift)" />
+      <text x="161" y="771" font-size="21.5" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">运营洞察</text>
+      <path d="M 1428 629 h 22 v 29 h 11 l -22 24 l -22 -24 h 11 Z" fill="url(#arrow-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <ellipse cx="1439" cy="788" rx="81" ry="13" fill="url(#platform)" stroke="url(#platform-edge)" stroke-width="3.6" filter="url(#ring-lift)" />
+      <rect x="1365" y="738" width="148" height="51" fill="url(#right-pill)" rx="13" filter="url(#pill-lift)" />
+      <text x="1439" y="771" font-size="19" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">运营提升与价值</text>
+    </g>
+    <g id="performance-indicators">
+      <rect x="367" y="683" width="866" height="134" fill="url(#summary-tint)" rx="67" stroke="#6DABF8" stroke-width="1.1" />
+      <g id="indicator-1">
+        <circle cx="464.0" cy="749" r="51" fill="url(#metric)" filter="url(#pill-lift)" />
+        <path d="M 447.333 726.000 L 467.333 726.000 L 467.333 744.333 L 457.333 744.333 M 450.667 744.333 L 447.333 744.333 L 447.333 726.000 M 467.333 731.000 L 475.667 731.000 L 480.667 737.667 L 480.667 744.333 L 477.333 744.333 M 467.333 744.333 L 470.667 744.333 M 470.667 731.000 L 470.667 737.667 L 480.667 737.667 M 445.667 731.000 L 454.000 731.000 M 445.667 736.000 L 452.333 736.000 M 457.333 744.333 C 457.333 746.174 455.841 747.667 454.000 747.667 C 452.159 747.667 450.667 746.174 450.667 744.333 C 450.667 742.492 452.159 741.000 454.000 741.000 C 455.841 741.000 457.333 742.492 457.333 744.333 Z M 477.333 744.333 C 477.333 746.174 475.841 747.667 474.000 747.667 C 472.159 747.667 470.667 746.174 470.667 744.333 C 470.667 742.492 472.159 741.000 474.000 741.000 C 475.841 741.000 477.333 742.492 477.333 744.333 Z" fill="none" stroke="#FFFFFF" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="464.0" y="775" font-size="14.6" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">交付及时率</text>
+      </g>
+      <g id="indicator-2">
+        <circle cx="598.4" cy="749" r="51" fill="url(#metric)" filter="url(#pill-lift)" />
+        <path d="M 598.400 719.333 L 606.733 724.333 L 606.733 732.667 L 598.400 737.667 L 590.067 732.667 L 590.067 724.333 Z M 590.067 724.333 L 598.400 729.333 L 606.733 724.333 M 598.400 729.333 L 598.400 737.667 M 588.400 732.667 L 596.733 737.667 L 596.733 746.000 L 588.400 751.000 L 580.067 746.000 L 580.067 737.667 Z M 580.067 737.667 L 588.400 742.667 L 596.733 737.667 M 588.400 742.667 L 588.400 751.000 M 608.400 732.667 L 616.733 737.667 L 616.733 746.000 L 608.400 751.000 L 600.067 746.000 L 600.067 737.667 Z M 600.067 737.667 L 608.400 742.667 L 616.733 737.667 M 608.400 742.667 L 608.400 751.000" fill="none" stroke="#FFFFFF" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="598.4" y="775" font-size="13.8" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">库存周转天数</text>
+      </g>
+      <g id="indicator-3">
+        <circle cx="732.8" cy="749" r="51" fill="url(#metric)" filter="url(#pill-lift)" />
+        <path d="M 736.133 724.333 C 736.133 717.667 716.133 717.667 716.133 724.333 C 716.133 731.000 736.133 731.000 736.133 724.333 Z M 716.133 724.333 L 716.133 742.667 C 716.133 747.667 727.800 749.333 732.800 746.000 M 716.133 732.667 C 716.133 737.667 727.800 739.333 734.467 736.000 M 716.133 739.333 C 716.133 744.333 727.800 744.333 732.800 742.667 M 749.467 737.667 C 749.467 732.667 732.800 732.667 732.800 737.667 C 732.800 742.667 749.467 742.667 749.467 737.667 Z M 732.800 737.667 L 732.800 747.667 C 732.800 752.667 749.467 752.667 749.467 747.667 L 749.467 737.667 M 732.800 742.667 C 732.800 747.667 749.467 747.667 749.467 742.667" fill="none" stroke="#FFFFFF" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="732.8" y="775" font-size="14.6" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">采购成本</text>
+      </g>
+      <g id="indicator-4">
+        <circle cx="867.2" cy="749" r="51" fill="url(#metric)" filter="url(#pill-lift)" />
+        <path d="M 867.200 719.333 C 872.200 722.667 878.867 724.333 882.200 724.333 L 882.200 736.000 C 882.200 744.333 877.200 749.333 867.200 752.667 C 857.200 749.333 852.200 744.333 852.200 736.000 L 852.200 724.333 C 855.533 724.333 862.200 722.667 867.200 719.333 Z M 858.867 736.000 L 863.867 741.000 L 875.533 729.333" fill="none" stroke="#FFFFFF" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="867.2" y="775" font-size="14.6" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">供应商质量</text>
+      </g>
+      <g id="indicator-5">
+        <circle cx="1001.6" cy="749" r="51" fill="url(#metric)" filter="url(#pill-lift)" />
+        <path d="M 988.267 719.333 L 1009.933 719.333 L 1016.600 726.000 L 1016.600 751.000 L 988.267 751.000 Z M 1009.933 719.333 L 1009.933 726.000 L 1016.600 726.000 M 993.267 729.333 L 1006.600 729.333 M 993.267 736.000 L 1009.933 736.000 M 993.267 742.667 L 1001.600 742.667 M 1009.933 742.667 L 1009.933 746.000 M 1009.933 749.333 L 1009.933 751.000" fill="none" stroke="#FFFFFF" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="1001.6" y="775" font-size="14.6" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">供应链风险</text>
+      </g>
+      <g id="indicator-6">
+        <circle cx="1136.0" cy="749" r="51" fill="url(#metric)" filter="url(#pill-lift)" />
+        <path d="M 1124.333 747.667 C 1117.667 732.667 1126.000 726.000 1136.000 726.000 C 1142.667 726.000 1147.667 724.333 1152.667 719.333 C 1152.667 741.000 1141.000 752.667 1127.667 747.667 M 1122.667 752.667 C 1129.333 742.667 1139.333 736.000 1146.000 729.333" fill="none" stroke="#FFFFFF" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="1136.0" y="775" font-size="14.6" font-family="Microsoft YaHei" font-weight="700" fill="#FFFFFF" text-anchor="middle">绿色低碳</text>
+      </g>
+      <path d="M 342 728 L 323 749 L 342 770 L 332 749 Z" fill="url(#arrow-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 1258 728 L 1277 749 L 1258 770 L 1268 749 Z" fill="url(#arrow-blue)" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+</g>
+

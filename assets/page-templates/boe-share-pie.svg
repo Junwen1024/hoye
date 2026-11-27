@@ -1,0 +1,13 @@
+<g id="generated-content" data-template="body">
+  <!-- Adapted from PPT Master templates/charts/pie_chart.svg (MIT). See PPT-MASTER-LICENSE.txt. -->
+  <g id="header-title">
+    <text x="110" y="64" font-size="34" fill="#111214" font-weight="700" text-anchor="start">构成占比饼图</text>
+  </g>
+  <g id="body-content">
+    <text x="110" y="176" font-size="26" fill="#003E8A" font-weight="700" text-anchor="start">展示各类别在整体中的占比（示例）</text>
+    <rect x="110" y="209" width="1380" height="589" fill="#FFFFFF" rx="12" stroke="#D8E6F5" />
+    <g data-pptx-replace-with="chart">
+      <metadata type="application/json">{"type": "pie", "name": "各产品线收入占比（%）", "x": 140, "y": 231, "width": 1320, "height": 527, "categories": ["产品线 A", "产品线 B", "产品线 C", "产品线 D", "其他"], "series": [{"name": "收入占比", "values": [35, 25, 20, 12, 8]}], "colors": ["#015BBB", "#147765", "#59A4E3", "#D48B23", "#A8B7CB"]}</metadata>
+    </g>
+  </g>
+</g>

@@ -1,0 +1,50 @@
+<g id="generated-content" data-template="body">
+  <!-- Adapted from PPT Master templates/charts/sankey_chart.svg (MIT). See PPT-MASTER-LICENSE.txt. -->
+  <g id="header-title">
+    <text x="110" y="64" font-size="34" fill="#111214" font-weight="700" text-anchor="start">资源流向桑基图</text>
+  </g>
+  <g id="body-content">
+    <defs>
+      <linearGradient id="main-tone" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#081B36" />
+        <stop offset="1" stop-color="#143962" />
+      </linearGradient>
+    </defs>
+    <rect x="108" y="146" width="1384" height="654" fill="url(#main-tone)" rx="22" />
+    <text x="150" y="211" font-size="38" fill="#FFFFFF" font-weight="700" text-anchor="start">资源投入如何转化为项目产出</text>
+    <text x="151" y="251" font-size="21" fill="#A7C8E6" font-weight="400" text-anchor="start">以 100 单位资源为例，展示投入来源、项目分配与产出方向</text>
+    <text x="168" y="297" font-size="22" fill="#A7C8E6" font-weight="700" text-anchor="start">投入来源</text>
+    <text x="756" y="297" font-size="22" fill="#A7C8E6" font-weight="700" text-anchor="start">项目分配</text>
+    <text x="1171" y="297" font-size="22" fill="#A7C8E6" font-weight="700" text-anchor="start">产出方向</text>
+    <path d="M 373 326 C 548.76 326 548.76 326 711 326 L 711 402.5 C 548.76 402.5 548.76 402.5 373 402.5 Z" fill="#44BBFF" fill-opacity="0.54" />
+    <path d="M 373 402.5 C 548.76 402.5 548.76 514 711 514 L 711 565.0 C 548.76 565.0 548.76 453.5 373 453.5 Z" fill="#44BBFF" fill-opacity="0.54" />
+    <path d="M 373 453.5 C 548.76 453.5 548.76 644 711 644 L 711 669.5 C 548.76 669.5 548.76 479.0 373 479.0 Z" fill="#44BBFF" fill-opacity="0.54" />
+    <path d="M 373 560 C 548.76 560 548.76 402.5 711 402.5 L 711 453.5 C 548.76 453.5 548.76 611.0 373 611.0 Z" fill="#24DBC0" fill-opacity="0.54" />
+    <path d="M 373 611.0 C 548.76 611.0 548.76 565.0 711 565.0 L 711 590.5 C 548.76 590.5 548.76 636.5 373 636.5 Z" fill="#24DBC0" fill-opacity="0.54" />
+    <path d="M 373 636.5 C 548.76 636.5 548.76 669.5 711 669.5 L 711 695.0 C 548.76 695.0 548.76 662.0 373 662.0 Z" fill="#24DBC0" fill-opacity="0.54" />
+    <path d="M 747 326 C 940.44 326 940.44 326 1119 326 L 1119 422.9 C 940.44 422.9 940.44 422.9 747 422.9 Z" fill="#44BBFF" fill-opacity="0.54" />
+    <path d="M 747 422.9 C 940.44 422.9 940.44 528 1119 528 L 1119 558.6 C 940.44 558.6 940.44 453.5 747 453.5 Z" fill="#44BBFF" fill-opacity="0.54" />
+    <path d="M 747 514 C 940.44 514 940.44 422.9 1119 422.9 L 1119 466.25 C 940.44 466.25 940.44 557.35 747 557.35 Z" fill="#24DBC0" fill-opacity="0.54" />
+    <path d="M 747 557.35 C 940.44 557.35 940.44 558.6 1119 558.6 L 1119 591.75 C 940.44 591.75 940.44 590.5 747 590.5 Z" fill="#24DBC0" fill-opacity="0.54" />
+    <path d="M 747 644 C 940.44 644 940.44 642 1119 642 L 1119 693.0 C 940.44 693.0 940.44 695.0 747 695.0 Z" fill="#9E9DFF" fill-opacity="0.54" />
+    <rect x="337" y="326" width="36" height="153.0" fill="#44BBFF" rx="5" />
+    <text x="167" y="409.5" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">预算  60</text>
+    <rect x="337" y="560" width="36" height="102.0" fill="#24DBC0" rx="5" />
+    <text x="167" y="618.0" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">团队工时  40</text>
+    <rect x="711" y="326" width="36" height="127.5" fill="#44BBFF" rx="5" />
+    <rect x="755" y="365.75" width="132" height="37" fill="#153D67" rx="6" />
+    <text x="763" y="396.75" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">数智运营  50</text>
+    <rect x="711" y="514" width="36" height="76.5" fill="#24DBC0" rx="5" />
+    <rect x="755" y="528.25" width="132" height="37" fill="#153D67" rx="6" />
+    <text x="763" y="559.25" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">交付改善  30</text>
+    <rect x="711" y="644" width="36" height="51.0" fill="#9E9DFF" rx="5" />
+    <rect x="755" y="645.5" width="132" height="37" fill="#153D67" rx="6" />
+    <text x="763" y="676.5" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">基础建设  20</text>
+    <rect x="1119" y="326" width="36" height="140.25" fill="#44BBFF" rx="5" />
+    <text x="1171" y="403.125" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">效率提升  55</text>
+    <rect x="1119" y="528" width="36" height="63.75" fill="#24DBC0" rx="5" />
+    <text x="1171" y="566.875" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">质量保障  25</text>
+    <rect x="1119" y="642" width="36" height="51.0" fill="#9E9DFF" rx="5" />
+    <text x="1171" y="674.5" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">能力沉淀  20</text>
+  </g>
+</g>

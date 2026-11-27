@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="560" viewBox="0 0 560 560" role="img" aria-labelledby="title desc">
+  <title id="title">好页 HOYE 标志</title>
+  <desc id="desc">蓝色倾斜圆角页面图形，内部为白色 H 字母，后方有两层浅蓝页面；下方为好页和 HOYE 字标。</desc>
+  <defs>
+    <linearGradient id="frontBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5F91F5"/>
+      <stop offset="1" stop-color="#2458E8"/>
+    </linearGradient>
+    <linearGradient id="backBlue1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8FB2F4" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#A9C3F5" stop-opacity=".48"/>
+    </linearGradient>
+    <linearGradient id="backBlue2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A9C5F6" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#C6D7F8" stop-opacity=".42"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rear pages -->
+  <path d="M183 116 L383 63 Q407 57 407 81 L407 291 Q407 311 388 319 L181 377 Q159 383 159 360 L159 165 Q159 123 183 116Z"
+        fill="url(#backBlue2)"/>
+  <path d="M148 105 L350 53 Q374 47 374 71 L374 282 Q374 302 354 310 L147 369 Q125 375 125 352 L125 154 Q125 112 148 105Z"
+        fill="url(#backBlue1)"/>
+
+  <!-- Main tilted page -->
+  <path d="M95 105 L302 49 Q327 42 327 68 L327 278 Q327 300 306 307 L93 366 Q69 373 69 348 L69 153 Q69 112 95 105Z"
+        fill="url(#frontBlue)"/>
+
+  <!-- White geometric H cutout -->
+  <path d="M123 160 Q124 153 132 151 L163 143 Q171 141 169 150 L153 224 L204 210 L220 137 Q222 129 230 127 L261 119 Q270 117 268 126 L243 250 Q241 258 233 260 L202 268 Q194 270 196 261 L204 226 L146 242 L137 286 Q135 294 127 296 L97 304 Q88 306 90 297 L123 160Z"
+        fill="#FFFFFF"/>
+
+  <!-- Wordmark -->
+  <g fill="#10234F">
+    <text x="42" y="463" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="76" font-weight="800" letter-spacing="1">好页</text>
+    <text x="245" y="463" font-family="Arial,'Helvetica Neue',sans-serif" font-size="67" font-weight="600" letter-spacing="8">HOYE</text>
+  </g>
+</svg>

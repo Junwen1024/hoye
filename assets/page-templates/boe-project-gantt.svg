@@ -1,0 +1,83 @@
+<g id="generated-content" data-template="body">
+  <g id="header-title" data-safe-area="110,48,1310,77">
+    <text x="110" y="64" fill="#111214" font-family="Microsoft YaHei" font-size="34" font-weight="700" text-anchor="start">项目计划甘特图</text>
+  </g>
+  <g id="body-content" data-safe-area="76,140,1448,710">
+    <text x="108" y="176" fill="#003E8A" font-family="Microsoft YaHei" font-size="25" font-weight="700" text-anchor="start">按周查看计划区间、并行任务与交付节点</text>
+    <line x1="108" y1="202" x2="1492" y2="202" stroke="#C7DBF2" stroke-width="1" />
+    <rect x="1056" y="237" width="24" height="10" rx="5" fill="#147765" stroke="none" />
+    <text x="1087" y="248" fill="#526780" font-family="Microsoft YaHei" font-size="16" font-weight="400" text-anchor="start">已完成</text>
+    <rect x="1176" y="237" width="24" height="10" rx="5" fill="#015BBB" stroke="none" />
+    <text x="1207" y="248" fill="#526780" font-family="Microsoft YaHei" font-size="16" font-weight="400" text-anchor="start">进行中</text>
+    <rect x="1296" y="237" width="24" height="10" rx="5" fill="#A4BFE1" stroke="none" />
+    <text x="1327" y="248" fill="#526780" font-family="Microsoft YaHei" font-size="16" font-weight="400" text-anchor="start">待启动</text>
+    <rect x="108" y="289" width="1342" height="52" rx="9" fill="#E2EFFE" stroke="none" />
+    <text x="129" y="323" fill="#003E8A" font-family="Microsoft YaHei" font-size="19" font-weight="700" text-anchor="start">任务</text>
+    <text x="302" y="323" fill="#003E8A" font-family="Microsoft YaHei" font-size="19" font-weight="700" text-anchor="start">责任方</text>
+    <text x="490.0" y="323" fill="#003E8A" font-family="Microsoft YaHei" font-size="17" font-weight="700" text-anchor="middle">第 1 周</text>
+    <text x="618.0" y="323" fill="#003E8A" font-family="Microsoft YaHei" font-size="17" font-weight="700" text-anchor="middle">第 2 周</text>
+    <text x="746.0" y="323" fill="#003E8A" font-family="Microsoft YaHei" font-size="17" font-weight="700" text-anchor="middle">第 3 周</text>
+    <text x="874.0" y="323" fill="#003E8A" font-family="Microsoft YaHei" font-size="17" font-weight="700" text-anchor="middle">第 4 周</text>
+    <text x="1002.0" y="323" fill="#003E8A" font-family="Microsoft YaHei" font-size="17" font-weight="700" text-anchor="middle">第 5 周</text>
+    <text x="1130.0" y="323" fill="#003E8A" font-family="Microsoft YaHei" font-size="17" font-weight="700" text-anchor="middle">第 6 周</text>
+    <text x="1258.0" y="323" fill="#003E8A" font-family="Microsoft YaHei" font-size="17" font-weight="700" text-anchor="middle">第 7 周</text>
+    <text x="1386.0" y="323" fill="#003E8A" font-family="Microsoft YaHei" font-size="17" font-weight="700" text-anchor="middle">第 8 周</text>
+    <g id="task-1">
+      <rect x="108" y="341" width="1342" height="67" rx="0" fill="#FFFFFF" stroke="none" />
+      <line x1="108" y1="408" x2="1450" y2="408" stroke="#C7DBF2" stroke-width="1" />
+      <text x="129" y="382" fill="#162A49" font-family="Microsoft YaHei" font-size="20" font-weight="700" text-anchor="start">项目立项</text>
+      <text x="302" y="382" fill="#526780" font-family="Microsoft YaHei" font-size="16" font-weight="400" text-anchor="start">项目负责人</text>
+    </g>
+    <g id="task-2">
+      <rect x="108" y="408" width="1342" height="67" rx="0" fill="#F6F9FD" stroke="none" />
+      <line x1="108" y1="475" x2="1450" y2="475" stroke="#C7DBF2" stroke-width="1" />
+      <text x="129" y="449" fill="#162A49" font-family="Microsoft YaHei" font-size="20" font-weight="700" text-anchor="start">需求梳理</text>
+      <text x="302" y="449" fill="#526780" font-family="Microsoft YaHei" font-size="16" font-weight="400" text-anchor="start">业务团队</text>
+    </g>
+    <g id="task-3">
+      <rect x="108" y="475" width="1342" height="67" rx="0" fill="#FFFFFF" stroke="none" />
+      <line x1="108" y1="542" x2="1450" y2="542" stroke="#C7DBF2" stroke-width="1" />
+      <text x="129" y="516" fill="#162A49" font-family="Microsoft YaHei" font-size="20" font-weight="700" text-anchor="start">方案设计</text>
+      <text x="302" y="516" fill="#526780" font-family="Microsoft YaHei" font-size="16" font-weight="400" text-anchor="start">产品团队</text>
+    </g>
+    <g id="task-4">
+      <rect x="108" y="542" width="1342" height="67" rx="0" fill="#F6F9FD" stroke="none" />
+      <line x1="108" y1="609" x2="1450" y2="609" stroke="#C7DBF2" stroke-width="1" />
+      <text x="129" y="583" fill="#162A49" font-family="Microsoft YaHei" font-size="20" font-weight="700" text-anchor="start">开发与联调</text>
+      <text x="302" y="583" fill="#526780" font-family="Microsoft YaHei" font-size="16" font-weight="400" text-anchor="start">交付团队</text>
+    </g>
+    <g id="task-5">
+      <rect x="108" y="609" width="1342" height="67" rx="0" fill="#FFFFFF" stroke="none" />
+      <line x1="108" y1="676" x2="1450" y2="676" stroke="#C7DBF2" stroke-width="1" />
+      <text x="129" y="650" fill="#162A49" font-family="Microsoft YaHei" font-size="20" font-weight="700" text-anchor="start">用户验收</text>
+      <text x="302" y="650" fill="#526780" font-family="Microsoft YaHei" font-size="16" font-weight="400" text-anchor="start">业务团队</text>
+    </g>
+    <g id="task-6">
+      <rect x="108" y="676" width="1342" height="67" rx="0" fill="#F6F9FD" stroke="none" />
+      <line x1="108" y1="743" x2="1450" y2="743" stroke="#C7DBF2" stroke-width="1" />
+      <text x="129" y="717" fill="#162A49" font-family="Microsoft YaHei" font-size="20" font-weight="700" text-anchor="start">上线与交接</text>
+      <text x="302" y="717" fill="#526780" font-family="Microsoft YaHei" font-size="16" font-weight="400" text-anchor="start">运维团队</text>
+    </g>
+    <line x1="426" y1="341" x2="426" y2="743" stroke="#D9E5F4" stroke-width="1" />
+    <line x1="554" y1="341" x2="554" y2="743" stroke="#D9E5F4" stroke-width="1" />
+    <line x1="682" y1="341" x2="682" y2="743" stroke="#D9E5F4" stroke-width="1" />
+    <line x1="810" y1="341" x2="810" y2="743" stroke="#D9E5F4" stroke-width="1" />
+    <line x1="938" y1="341" x2="938" y2="743" stroke="#D9E5F4" stroke-width="1" />
+    <line x1="1066" y1="341" x2="1066" y2="743" stroke="#D9E5F4" stroke-width="1" />
+    <line x1="1194" y1="341" x2="1194" y2="743" stroke="#D9E5F4" stroke-width="1" />
+    <line x1="1322" y1="341" x2="1322" y2="743" stroke="#D9E5F4" stroke-width="1" />
+    <line x1="1450" y1="341" x2="1450" y2="743" stroke="#D9E5F4" stroke-width="1" />
+    <rect x="434" y="365.5" width="112" height="18" rx="9" fill="#147765" stroke="none" />
+    <rect x="434" y="432.5" width="240" height="18" rx="9" fill="#147765" stroke="none" />
+    <rect x="562" y="499.5" width="240" height="18" rx="9" fill="#015BBB" stroke="none" />
+    <rect x="690" y="566.5" width="496" height="18" rx="9" fill="#A4BFE1" stroke="none" />
+    <rect x="1074" y="633.5" width="240" height="18" rx="9" fill="#A4BFE1" stroke="none" />
+    <rect x="1330" y="700.5" width="112" height="18" rx="9" fill="#A4BFE1" stroke="none" />
+    <line x1="682" y1="339" x2="682" y2="743" stroke="#015BBB" stroke-width="1.8" stroke-dasharray="4,4" />
+    <text x="691" y="276" fill="#015BBB" font-family="Microsoft YaHei" font-size="15" font-weight="700" text-anchor="start">当前进度线</text>
+    <rect x="108" y="755" width="1384" height="63" rx="12" fill="#F1F7FE" stroke="none" />
+    <rect x="108" y="765" width="4" height="43" rx="2" fill="#015BBB" stroke="none" />
+    <text x="132" y="793" fill="#015BBB" font-family="Microsoft YaHei" font-size="18" font-weight="700" text-anchor="start">调整说明</text>
+    <text x="245" y="793" fill="#162A49" font-family="Microsoft YaHei" font-size="19" font-weight="400" text-anchor="start">拖动任务条可调整开始、结束与计划跨度，标注与图形位置需一起更新。</text>
+  </g>
+</g>

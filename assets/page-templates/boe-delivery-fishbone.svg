@@ -1,0 +1,86 @@
+<g id="generated-content" data-template="body">
+  <g id="header-title" data-safe-area="110,48,1310,77">
+    <text x="110" y="64" fill="#111214" font-family="Microsoft YaHei" font-size="34" font-weight="700" text-anchor="start">交付延期鱼骨图</text>
+  </g>
+  <g id="body-content" data-safe-area="76,140,1448,710">
+    <text x="108" y="176" fill="#003E8A" font-family="Microsoft YaHei" font-size="25" font-weight="700" text-anchor="start">围绕交付延期梳理候选原因，随后逐项核验</text>
+    <line x1="108" y1="202" x2="1492" y2="202" stroke="#C7DBF2" stroke-width="1" />
+    <line x1="118" y1="466" x2="1195" y2="466" stroke="#015BBB" stroke-width="5" />
+    <path d="M 1211 466 l -9 -4.5 v 9 Z" fill="#015BBB" stroke="none" stroke-width="1" stroke-linejoin="round" />
+    <line x1="207" y1="350" x2="373" y2="466" stroke="#3D80CB" stroke-width="3" />
+    <circle cx="373" cy="466" r="5" fill="#FFFFFF" stroke="#015BBB" stroke-width="2" />
+    <g id="cause--1-0">
+      <rect x="135" y="231" width="239" height="119" rx="12" fill="#FFFFFF" stroke="#C7DBF2" />
+      <rect x="135" y="231" width="239" height="35" rx="10" fill="#EBF4FF" stroke="none" />
+      <text x="149" y="256" fill="#003E8A" font-family="Microsoft YaHei" font-size="18" font-weight="700" text-anchor="start">需求</text>
+      <circle cx="155" cy="292" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="168" y="298" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">临时变更频繁</text>
+      <circle cx="155" cy="321" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="168" y="327" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">验收口径不清</text>
+    </g>
+    <line x1="544" y1="350" x2="710" y2="466" stroke="#3D80CB" stroke-width="3" />
+    <circle cx="710" cy="466" r="5" fill="#FFFFFF" stroke="#015BBB" stroke-width="2" />
+    <g id="cause--1-1">
+      <rect x="472" y="231" width="239" height="119" rx="12" fill="#FFFFFF" stroke="#C7DBF2" />
+      <rect x="472" y="231" width="239" height="35" rx="10" fill="#EBF4FF" stroke="none" />
+      <text x="486" y="256" fill="#003E8A" font-family="Microsoft YaHei" font-size="18" font-weight="700" text-anchor="start">计划</text>
+      <circle cx="492" cy="292" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="505" y="298" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">缓冲时间不足</text>
+      <circle cx="492" cy="321" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="505" y="327" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">依赖关系遗漏</text>
+    </g>
+    <line x1="881" y1="350" x2="1047" y2="466" stroke="#3D80CB" stroke-width="3" />
+    <circle cx="1047" cy="466" r="5" fill="#FFFFFF" stroke="#015BBB" stroke-width="2" />
+    <g id="cause--1-2">
+      <rect x="809" y="231" width="239" height="119" rx="12" fill="#FFFFFF" stroke="#C7DBF2" />
+      <rect x="809" y="231" width="239" height="35" rx="10" fill="#EBF4FF" stroke="none" />
+      <text x="823" y="256" fill="#003E8A" font-family="Microsoft YaHei" font-size="18" font-weight="700" text-anchor="start">资源</text>
+      <circle cx="829" cy="292" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="842" y="298" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">关键岗位冲突</text>
+      <circle cx="829" cy="321" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="842" y="327" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">产能预留不足</text>
+    </g>
+    <line x1="207" y1="582" x2="373" y2="466" stroke="#3D80CB" stroke-width="3" />
+    <circle cx="373" cy="466" r="5" fill="#FFFFFF" stroke="#015BBB" stroke-width="2" />
+    <g id="cause-1-0">
+      <rect x="135" y="582" width="239" height="119" rx="12" fill="#FFFFFF" stroke="#C7DBF2" />
+      <rect x="135" y="582" width="239" height="35" rx="10" fill="#EBF4FF" stroke="none" />
+      <text x="149" y="607" fill="#003E8A" font-family="Microsoft YaHei" font-size="18" font-weight="700" text-anchor="start">流程</text>
+      <circle cx="155" cy="643" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="168" y="649" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">审批等待时间长</text>
+      <circle cx="155" cy="672" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="168" y="678" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">交接信息缺失</text>
+    </g>
+    <line x1="544" y1="582" x2="710" y2="466" stroke="#3D80CB" stroke-width="3" />
+    <circle cx="710" cy="466" r="5" fill="#FFFFFF" stroke="#015BBB" stroke-width="2" />
+    <g id="cause-1-1">
+      <rect x="472" y="582" width="239" height="119" rx="12" fill="#FFFFFF" stroke="#C7DBF2" />
+      <rect x="472" y="582" width="239" height="35" rx="10" fill="#EBF4FF" stroke="none" />
+      <text x="486" y="607" fill="#003E8A" font-family="Microsoft YaHei" font-size="18" font-weight="700" text-anchor="start">物料</text>
+      <circle cx="492" cy="643" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="505" y="649" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">到料时间波动</text>
+      <circle cx="492" cy="672" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="505" y="678" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">替代方案未确认</text>
+    </g>
+    <line x1="881" y1="582" x2="1047" y2="466" stroke="#3D80CB" stroke-width="3" />
+    <circle cx="1047" cy="466" r="5" fill="#FFFFFF" stroke="#015BBB" stroke-width="2" />
+    <g id="cause-1-2">
+      <rect x="809" y="582" width="239" height="119" rx="12" fill="#FFFFFF" stroke="#C7DBF2" />
+      <rect x="809" y="582" width="239" height="35" rx="10" fill="#EBF4FF" stroke="none" />
+      <text x="823" y="607" fill="#003E8A" font-family="Microsoft YaHei" font-size="18" font-weight="700" text-anchor="start">外部协同</text>
+      <circle cx="829" cy="643" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="842" y="649" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">供应商反馈慢</text>
+      <circle cx="829" cy="672" r="3" fill="#015BBB" stroke="none" stroke-width="1" />
+      <text x="842" y="678" fill="#526780" font-family="Microsoft YaHei" font-size="18" font-weight="400" text-anchor="start">物流时效波动</text>
+    </g>
+    <g id="effect">
+      <rect x="1212" y="397" width="279" height="138" rx="17" fill="#003E8A" stroke="none" />
+      <text x="1351.5" y="439" fill="#C1E0FF" font-family="Microsoft YaHei" font-size="17" font-weight="700" text-anchor="middle">复盘问题</text>
+      <text x="1351.5" y="485" fill="#FFFFFF" font-family="Microsoft YaHei" font-size="32" font-weight="700" text-anchor="middle">交付延期</text>
+    </g>
+    <rect x="108" y="755" width="1384" height="63" rx="12" fill="#F1F7FE" stroke="none" />
+    <rect x="108" y="765" width="4" height="43" rx="2" fill="#015BBB" stroke="none" />
+    <text x="132" y="793" fill="#015BBB" font-family="Microsoft YaHei" font-size="18" font-weight="700" text-anchor="start">验证方式</text>
+    <text x="245" y="793" fill="#162A49" font-family="Microsoft YaHei" font-size="19" font-weight="400" text-anchor="start">用变更单、计划基线和到货记录逐项核验，再确认根因。</text>
+  </g>
+</g>
